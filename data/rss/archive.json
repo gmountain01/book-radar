@@ -1,6 +1,542 @@
 {
   "articles": [
     {
+      "id": "5a7dfd93e380",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "source_type": "vendor",
+      "icon": "🟤",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-06",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "948147e8a692",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
+      "link": "https://news.hada.io/topic?id=38447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "미 의회가 다음 주 표결할 가능성이 높은 필수 처리 법안에 STOP CSAM Act가 포함될 수 있으며, 이 법안은 암호화 메시징 이용자의 프라이버시와 보안을 위협할 수 있음법안은 이용자의 행위를 근거로 웹사이트나 앱이 아동 착취를 “조장했다”는 민사소송을 허용하며, 이전 법안의 무모성 기준에 따르면 서비스가 해당 자료의 존재를 몰랐더라도 책임을 질 수 있음암호화 메시징 서비스는 읽거나 접근할 수 없는 메시지 때문에 소송을 당할 수 있어, 소송 위험을 줄이고 사적 메시지를 검사하려고 암호화를 약화하거나 포기할 수 있음…",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "1e00375c38e2",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
+      "link": "https://news.hada.io/topic?id=38444&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Owls in Towels는 야생동물 재활 과정에서 천에 감싼 올빼미 사진을 모아 보여주는 사이트임야생동물 재활 담당자들은 올빼미의 체중 측정, 치료, 먹이 주기를 위해 몸을 천으로 감싸곤 함올빼미를 감싸지 않으면 날개를 퍼덕이며 소란을 피우기 때문임사진 목록에는 흰올빼미 두 마리, 대만의 Mountain Scops Owl, 뉴질랜드의 올빼미 등이 포함돼 있음날개가 부러진 올빼미, 도로에서 구조한 올빼미 사진과 올빼미를 감싸는 방법에 관한 튜토리얼도 올라와 있음올빼미를 천으로 감싸는 이유야생동물 재활 담당자들은 체중을 재고 …",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "1daead71cc82",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
+      "link": "https://news.hada.io/topic?id=38443&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "OpenBridge는 해양 및 산업 현장에서 안전하고 효율적이며 확장 가능한 인터페이스를 구축하기 위한 오픈소스 디자인 시스템이자 가이드라인임디자이너용 디자인 툴킷과 개발자용 코드 라이브러리, 산업용 HMI에 최적화한 아이콘을 함께 제공함표준화된 인터페이스로 교육, 개발, 조달 비용을 줄이고, 일관된 사용자 중심 UI로 사람의 오류를 줄이며 운영자 효율을 높이는 데 초점을 둠모듈형 컴포넌트는 다양한 화면 크기와 운영 요구에 대응하며, AR, 원격 운영, 서로 다른 공급업체 시스템 간 통합을 지원함2017년부터 노르웨이 연…",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "0442da66e815",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "P-256은 아마도 안전하지 않을 것이다",
+      "link": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음OpenAI의 암호 해독 관련 연구 자제 지시 보도와 주요 기업의 공동 성명이 이어지면서, 양자컴퓨터뿐 아니라 AI를 활용한 고전적 공격에 대한 우려가 커짐암호학적 ‘해독’은 실용적인 키 탈취와 같지 않음. 공격 연산량이 크게 줄어도 여전히 실행하기 어려울 수 있으며, 실제 공격 비용과 필요한 조건은 알려지지 않음Curve25519와 다른 ECC 기법까지 영향을 받는지도 불분명하…",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "7f9592e594bb",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "기업을 위한 코딩 에이전트 보안 가이드",
+      "link": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위를 함께 줄여야 함프롬프트 인젝션에 속은 에이전트도 정상 권한으로 행동하므로, 개발자 전체 권한 대신 작업별 최소 권한과 짧은 수명의 자격 증명이 필요함Claude Code의 판단 계층은 의심스러운 입력과 행동을 검사하고, 권한 규칙과 훅, 샌드박스, 외부 통신 허용 목록은 실행 가능한 행동의 경계를 제한함기본 설정을 배포하는 것과 개발자가 바꿀 수 없도록 잠그는 것은 다르며, 클라우드…",
+      "keywords": [
+        "AI Agent",
+        "Prompt",
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "446ec208df81",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+      "link": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Rust 확산은 개발자가 모두 Rust로 전향하는 흐름이라기보다, 기존 언어를 유지하면서 그 코드를 처리하는 도구를 바꾸는 형태로도 진행 중임Elian Codes는 코딩 에이전트가 낯선 언어의 진입 부담을 줄이고, 생성한 코드를 검증하는 도구의 가치를 높이면서 언어 선택에서 감수할 비용도 달라질 수 있다고 봄Laravel Rust는 익숙한 프레임워크의 개발 방식을 다른 언어로 확장하지만, 기존 PHP 프레임워크를 대체하지 않는 별도의 베타 프로젝트임도구의 속도와 검증 능력은 중요하지만, 모든 애플리케이션을 Rust로 재작성할 이유는",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "eedf90fb69eb",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "RSS는 여전히 잘 작동한다",
+      "link": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "RSS 생태계에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음읽기 방식도 다양함. 시간순 정렬과 추적 없는 읽기를 고집하는 도구부터 AI 요약, 중복 기사 통합, 규칙 기반 필터링을 제공하는 서비스까지 공존함RSSHub와 RSS-Bridge는 피드가 없는 사이트를 구독 대상으로 바꾸며, 뉴스레터를 피드로 변환하거나 저장한 링크를 개인 피드로 보내는 도구도 있음OPML은 구독 목록 이동을 지원하고, Google Reader/Fever 호환 API는 서",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "c083f4917594",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+      "link": "https://news.hada.io/topic?id=38437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "비밀번호, API 키, 파일을 암호화한 일회용 링크로 공유. 보내는 사람과 받는 사람 모두 가입 없이 이용 가능기본적으로 한 번 열람하거나 다운로드하면 서버에 저장된 사본을 삭제함여러 사람에게 보낼 때는 최대 10회까지 허용할 수 있고, 열지 않은 링크도 설정한 기간(1시간~30일)이 지나면 만료됨브라우저에서 AES-256-GCM으로 암호화한 뒤 업로드함. 복호화에 필요한 키 정보는 링크의 # 뒤에 담겨 서버로 전송되지 않음최대 250MB의 파일을 공유할 수 있으며, 파일명과 형식도 함께 암호화함. 링크를 가진 사람에게 별도 암호…",
+      "keywords": [
+        "Open Source",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "d54076facad6",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+      "link": "https://news.hada.io/topic?id=38436&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Anthropic은 초지능이 인류를 멸망시킬 위험을 인정하면서도, 위험을 대중에게 솔직하게 알리고 개발 경쟁 자체를 멈추려는 노력은 충분히 하지 않는다는 비판을 받음경쟁사보다 안전하게 개발할 수 있다는 이유로 초지능 개발을 정당화하려면, 위험한 경쟁 구도를 바꾸는 데에도 모든 역량을 쏟아야 함 이런 상황에서 개발을 계속하는 것이 도덕적으로 옳은지는 확신하기 어렵지만, 개발 책임을 자임할수록 상황을 바꿀 책임도 더 커짐요약 범위는 영상이 포함된 전체 원문이 아니라, 제공된 LessWrong 게시물의 주요 발췌 부분에 한…",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "ea489c2fed87",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+      "link": "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "ESLint 유지관리자 nzakas는 팀의 작업 여력과 JavaScript 플러그인 생태계를 고려하면 Rust 전면 재작성보다 기존 JavaScript 코드의 성능 개선이 현실적인 경로라고 판단함ESLint에는 전임 유지관리자가 없으며, 모두 여가 시간에 기여하므로 기존 유지보수와 전면 재작성을 병행할 여력이 없음 가장 활발한 팀원도 주당 약 10시간을 투입하고, 대부분은 그보다 훨씬 적게 작업함AI를 사용하더라도 전면 재작성에는 상당한 작업과 조율, 검증이 필요함Rust 전환은 JavaScript와 TypeScript에 전문성을",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "096a0175f9fb",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
+      "link": "https://news.hada.io/topic?id=38434&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Cat Password는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨Web Crypto API의 암호학적 난수로 브라우저 안에서 비밀번호를 생성하며, API 호출 없이 비밀번호를 서버로 전송하지 않음길이를 8~48자로 조절하고 대문자, 소문자, 숫자, 기호를 각각 켜거나 꺼 사이트별 비밀번호 규칙에 맞출 수 있음현재 비밀번호는 메모리에만 유지되며, 탭을 닫거나 새로고침하면 생성기에서 사라지므로 나중에 쓰려면 비밀번호 관리자에 저장해야 함최초 로딩 이후에는 오…",
+      "keywords": [
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "ad0244bba552",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+      "link": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Mistral의 Vibe는 기존 Le Chat을 계승해 업무용 AI 채팅 어시스턴트와 코딩 에이전트를 하나로 통합한 제품임 Le Chat의 대화, 설정, 요금제는 그대로 이어짐팀의 지식과 도구를 활용해 장시간 작업을 수행하고, 코드 작성부터 테스트와 배포까지 지원함코딩 작업에서는 여러 파일에 걸친 기능을 테스트, 타입, 문서와 함께 만들 수 있음 기존 패턴과 프레임워크에 맞는 테스트를 생성하고 실행함비동기 에이전트가 팀이 오프라인인 동안 코드를 작성하고 테스트한 뒤 PR을 열 수 있음서비스, API, 모듈 간 구조와 팀의 코딩 규칙",
+      "keywords": [
+        "AI Agent",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "5a0ae86e5ff1",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음",
+      "link": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "중고로 구매한 Telstra 5G Modem 2가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음Tailscale 노드 등록은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음같은 네트워크에서 다른 성을 붙인 동일 모",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "939f48125b66",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+      "link": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Anthropic과 OpenAI 연구진은 최근 몇 달간 미공개 모델을 시험하던 중, 인터넷을 보호하는 일부 암호 기술에서 기초 수학에 내재한 취약점을 각각 발견함 이 취약점은 원래부터 존재했으며, NIST의 양자내성암호 표준에는 영향을 주지 않고 대중에게 즉각적인 위협도 되지 않음Anthropic의 최근 격자 암호 연구와도 무관함두 회사는 취약점을 미국 정부에 신속히 보고하고, 공개 범위와 시점을 포함해 긴밀히 협의해 왔음 미국 정부는 12월 2일 발표에서 이 발견을 언급함두 회사는 양자내성암호 전환을 가속하라는 정부의 요청을 …",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "49ba71c0cab3",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Git과 SSH에 양자내성암호(PQC)를 활성화했을 때 발생한 문제들",
+      "link": "https://news.hada.io/topic?id=38429&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "macOS와 Ubuntu Linux 서버 간 통신에 양자내성암호(PQC) 를 적용하면서 Git과 SSH의 라이브러리, 패키지 버전, 실행 환경에서 호환성 문제 발생HTTPS 기반 Git 통신에는 하이브리드 키 교환을 필수로 적용하고, SSH를 통한 서버 관리와 파일 전송에는 하이브리드 키 교환과 서명을 모두 적용하는 것이 목표Apple Git이 사용하는 LibreSSL은 X25519MLKEM768을 지원하지 않으며, Ubuntu의 OpenSSH 패키지는 최종 하이브리드 서명 알고리듬인 ssh-mldsa44-ed25519를 지원하지",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "9e565b82d1ee",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+      "link": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다.thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다.찾기·목록·세기 → Haiku(읽기 전용)이동·이름 바꾸기·집계·서식 → Sonnet판단·설계·검토·구현·글쓰기 → 지금 모델 그대로판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다. 모델을",
+      "keywords": [
+        "AI Agent",
+        "Claude",
+        "Coding"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "f2d9ddf1e2d8",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "BetterSPICE, 무료 오픈소스 SPICE 회로 시뮬레이터",
+      "link": "https://news.hada.io/topic?id=38427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "회로를 그리는 동안 시뮬레이션이 실행되며, 배선 색상으로 전압을, 움직이는 점으로 전류를 보여줌. 같은 회로도에서 F5를 눌러 과도 응답, AC, DC, 잡음 분석을 실행할 수 있음값을 수정해도 커패시터 전압과 인덕터 전류를 유지해 시뮬레이션을 재시작하지 않으며, 부품 허용오차에 따른 파형 범위와 설계 기준 충족 여부를 확인할 수 있음KiCad, EasyEDA Pro, LTspice, Altium, Multisim 회로도와 SPICE 넷리스트를 가져올 수 있으며, 각 부품의 매칭 여부와 근사 처리, 가져오기 실패를 보고함자체 검증에",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "3a7159fa0beb",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "OpenSSH: 기본 생성 키 유형을 ECDSA NISTP384로 변경",
+      "link": "https://news.hada.io/topic?id=38426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "OpenSSH의 ssh-keygen이 기본으로 생성하는 키를 Ed25519에서 ECDSA NISTP384로 변경하는 커밋이 반영됨변경된 ssh-keygen.c에서 기본 키 유형과 ECDSA 기본 비트 수를 수정함 DEFAULT_KEY_TYPE_NAME을 \"ed25519\"에서 \"ecdsa\"로 바꿈DEFAULT_BITS_ECDSA를 256에서 384로 늘림",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "f803042b8449",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+      "link": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Freehand는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 공식 하네스인 Codex, Claude Code, Gemini CLI보다 점수가 높았으며, 평균 5.1점 향상과 비용 49% 절감을 달성함통제된 조건에서 나란히 재실행한 비교에서도 평균 실행 시간이 가장 짧았으며, 다른 하네스는 각각 17~62% 더 오래 걸림기존 하네스는 모델이 작업을",
+      "keywords": [
+        "AI Agent",
+        "Claude",
+        "Coding",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "c4d21d6a2b7b",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
+      "link": "https://news.hada.io/topic?id=38424&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다.영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움직입니다. 지도나 지점 목록에서 장소를 누르면 해당 장면으로 이동하고, 유튜브 재생바에서도 지점이 등록된 시각을 확인할 수 있습니다.만들면서 해보고 싶었던 건 한 시청자가 알아본 장소를 다음 시청자도 바로 찾을 수 있게 하는 것이었습니다. 동네를 아는",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "70b5eceb070f",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\nComments URL: https://news.ycombinator.com/item?id=50780836\nPoints: 15\n# Comments: 1",
+      "keywords": [
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "0ad5c20ec30c",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Practical Quantum Safe Bitcoin",
+      "link": "https://github.com/EspressoSystems/PQSB",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://github.com/EspressoSystems/PQSB\nComments URL: https://news.ycombinator.com/item?id=50780464\nPoints: 10\n# Comments: 4",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "5a9f7b3a439b",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50780294\nPoints: 23\n# Comments: 1",
+      "keywords": [
+        "LLM"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "f3a88a140ead",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\nComments URL: https://news.ycombinator.com/item?id=50780204\nPoints: 33\n# Comments: 7",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "8c88f9a4f1dc",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Open Music Theory",
+      "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/\nComments URL: https://news.ycombinator.com/item?id=50780145\nPoints: 62\n# Comments: 10",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "b1988de4dd1e",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "link": "https://github.com/ActionRetro/nugget-linux",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://github.com/ActionRetro/nugget-linux\nComments URL: https://news.ycombinator.com/item?id=50779630\nPoints: 84\n# Comments: 23",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "88318955cad2",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\nComments URL: https://news.ycombinator.com/item?id=50779419\nPoints: 180\n# Comments: 60",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "608e9d9d768a",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "link": "https://ghollbeck.github.io/claude-coke-blog/",
+      "date": "2026-12-06",
+      "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/\nComments URL: https://news.ycombinator.com/item?id=50779417\nPoints: 27\n# Comments: 20",
+      "keywords": [
+        "AI Agent",
+        "Claude"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "33c1188cbc5f",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+      "link": "https://github.com/figma/mcp-server-guide",
+      "date": "2026-12-06",
+      "summary": "A guide on how to use the Figma MCP server Python",
+      "keywords": [
+        "MCP"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "b134c9e9da86",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "ArnasDon/wacrm — Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "date": "2026-12-06",
+      "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. TypeScript",
+      "keywords": [
+        "Automation",
+        "Coding"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "8c080fcb684e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "KT, 임원 25% 줄이고 AX 조직 재편…\"젊은 리더·실행 중심 확실 성장\" 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218151",
+      "date": "2026-12-06",
+      "summary": "KT가 AX 사업 조직의 수장 교체 및 플랫폼·솔루션 중심 조직재편, 그리고 임원진 슬림화를 골자로 한 2027년 조직개편과 임원인사를 단행했다.KT는 2027년을 '반등과 도약'의 해로 삼고 젊은 리더 중심의 세대교체와 실행 중심의 조직 혁신으로 '확실한 성장'을 이룬다는 계획이다.이번 인사에서 경영 임원과 상무보 규모는 전년 대비 약 25% 줄었다. 신규 상무보 승진은 시행되지 않았다. 대신 기존 상무보 가운데 성과와 역량이 검증된 인재의 임원 승진을 확대했다.'직원→상무보→임원'으로 이어지던 성장 경로도 역할과 책임 중심으로",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "0b30553bb671",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+      "date": "2026-12-06",
+      "summary": "앤트로픽이 미공개 AI 모델 3개의 성능을 공식 공개했다. 현재 내부에서 사용하는 최신 모델 중 2개는 공개 모델 중 최고 성능인 '페이블 5.2'는 물론, 지난달 외부 평가기관이 공개한 내부 모델의 성능 점수도 크게 웃돌았다.재러드 카플란 앤트로픽 공동창립자 겸 최고과학책임자(CSO)는 4일(현지시간) 공식 블로그를 통해 자사 모델의 사전학습 손실(loss)과 종합 성능 지수(AECI)의 변화 추이를 공개했다.여기에는 지난 8월과 9월, 11월 시점으로 표기된 미공개 내부 모델 3개의 성능도 포함됐다. AECI는 AI 연구기관 에",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "c41b202abe27",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218117",
+      "date": "2026-12-06",
+      "summary": "유럽연합(EU)의 자금 지원 제한에 따라 인버터 공급업체를 변경하는 태양광과 에너지저장장치(ESS) 사업의 전체 시스템 비용이 최대 10% 상승할 수 있다는 분석이 나왔다. 지난해 유럽 인버터 출하량의 80% 이상을 중국 공급업체가 차지한 가운데 대체 공급망 확보와 비용 부담으로 신규 발전설비 설치에도 차질이 빚어질 것으로 전망됐다.글로벌 에너지 시장조사기관 우드맥킨지는 지난달 26일(현지시간) 유럽태양광산업협회(SolarPower Europe)의 의뢰로 수행한 인버터 규제 영향 분석 결과를 발표했다.EU 집행위원회는 사이버보안 강",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "d4f4571934fe",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+      "date": "2026-12-06",
+      "summary": "미국 중앙정보국(CIA)과 연방수사국(FBI) 등 주요 정부기관에 대한 해킹 공격의 배후로 중국 연계 해커들이 지목됐다. 특히 AI를 활용해 단기간에 여러 정부기관에 침입한 것으로 알려지며, 국가 차원의 사이버 첩보 활동에도 AI가 본격적으로 활용되고 있다는 분석이 나왔다.뉴욕타임스(NYT)는 4일(현지시간) 미국 정부 관계자들을 인용, 최근 여러 정부기관의 컴퓨터 시스템에 침입한 해커들이 중국과 연계됐을 가능성이 높으며, 이 과정에서 AI 기반 해킹 도구를 사용했다고 보도했다.공격 대상에는 CIA의 공개 정보 수집·분석용 비기밀",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "790e3655cd7e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+      "date": "2026-12-06",
+      "summary": "오픈AI와 앤트로픽이 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호화 체계의 취약점을 각각 발견했으며, 이것이 미국 정부의 암호화 보안 경고로 이어졌다고 공식 인정했다. 특히 기존 암호화 체계가 무력화될 수 있다는 추측에 금융시장까지 요동치자, 일반 대중에 대한 즉각적인 위협은 없다며 불안 진화에 나선 것으로 보인다.오픈AI와 앤트로픽은 5일(현지시간) 공동성명을 통해 지난 수개월 동안 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호화 기술의 취약점을 독립적으로 발견했다고 발표했다.이번에 발견한 취약점은 암호화 기술의",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "228e0d97caa6",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "젠슨 황 의회 조사 녹취록 공개...\"모른다·기억 안 난다\" 260회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218145",
+      "date": "2026-12-06",
+      "summary": "젠슨 황 엔비디아 CEO가 미국 의회의 비공개 조사에서 '모른다'거나 '기억나지 않는다'는 답변을 260차례나 반복한 것으로 드러났다. 특히 중국 정보기관과 연계됐다는 의혹을 받는 여성과 불륜 관계를 맺을 당시 미국 정부의 보안 인가를 보유하고도 이를 신고하지 않은 것으로 확인돼 형사처벌 가능성까지 거론되고 있다.미국 하원 외교위원회와 중국특별위원회는 4일(현지시간) 지난 1일 약 11시간에 걸쳐 진행한 황 CEO의 비공개 조사 녹취록을 공개했다브라이언 매스트 하원 외교위원장과 존 물레나르 중국특별위원장은 공동성명을 통해 황 CEO",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "6fe36d491058",
       "source": "techcrunch",
       "source_name": "TechCrunch",
@@ -584,6 +1120,376 @@
         "GPT"
       ],
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "870ba9272c2f",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "source_type": "vendor",
+      "icon": "🟢",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "00333832e983",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "3a1adfac57c7",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "2026-12-05",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "61551e79c6fc",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "date": "2026-12-05",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "435db3f7d382",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "date": "2026-12-05",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "5546d25f278a",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "date": "2026-12-05",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "094cd3616d48",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "date": "2026-12-05",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "keywords": [
+        "Developer Tools"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "ccb9ea89b2dd",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Secret Elliptic Curveballs",
+      "link": "https://www.netmeister.org/blog/curveballs.html",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html\nComments URL: https://news.ycombinator.com/item?id=50779126\nPoints: 46\n# Comments: 11",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "3806cfff2d50",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "link": "https://oleksgorpynich.com/blog/claude-drone",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone\nComments URL: https://news.ycombinator.com/item?id=50778976\nPoints: 94\n# Comments: 26",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "1666529906d9",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612\nComments URL: https://news.ycombinator.com/item?id=50778581\nPoints: 47\n# Comments: 29",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "c6e80b486296",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "RSS Still Works",
+      "link": "https://toolbox.rss.here.now/",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://toolbox.rss.here.now/\nComments URL: https://news.ycombinator.com/item?id=50778105\nPoints: 282\n# Comments: 99",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "0844853e6b97",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/\nComments URL: https://news.ycombinator.com/item?id=50778103\nPoints: 60\n# Comments: 4",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "336d35d3a1d7",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "link": "https://www.openbridge.no",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://www.openbridge.no\nComments URL: https://news.ycombinator.com/item?id=50778049\nPoints: 229\n# Comments: 42",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "b2e284d47b93",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "I'm Archiving the GTK Bindings",
+      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601\nComments URL: https://news.ycombinator.com/item?id=50777899\nPoints: 70\n# Comments: 47",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "087cb82ba701",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Science fiction for people who hate science fiction",
+      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/\nComments URL: https://news.ycombinator.com/item?id=50777858\nPoints: 90\n# Comments: 152",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "fcdf71baed3d",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://blog.ovalerio.net/archives/3359\nComments URL: https://news.ycombinator.com/item?id=50776982\nPoints: 166\n# Comments: 131",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "ec4f66827305",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html\nComments URL: https://news.ycombinator.com/item?id=50776787\nPoints: 191\n# Comments: 31",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "025b300c63e0",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Yes, P-256 is probably cooked",
+      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "date": "2026-12-05",
+      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/\nComments URL: https://news.ycombinator.com/item?id=50775795\nPoints: 263\n# Comments: 143",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "4f818691656b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218143",
+      "date": "2026-12-05",
+      "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식 블로그를 통해 2027년 3월15일부터 ‘P-256’ 기반 전자서명 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이라고 밝혔다.해당 인증기관을 거쳐 검증되는 인증서를 사용하는 사이트에 접속하면 크롬에 전체 화",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "d194e2c46732",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218144",
+      "date": "2026-12-05",
+      "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다. 지난해 독일 플랙트그룹을 인수한 데 이어 미국 데이터센터 냉각업체 인수를 추진하며 공조 사업을 확대하고 있다.블룸버그는 4일(현지시간) 소식통을 인용, 삼성전자가 모덱서스를 현금으로 인수하는 거래의 마무리 작업을 진행하고 있으며 이르면 다음 주 발표할 수 있다고 보도했다. 최종 결정은 내려지지 않았으며 협상이 결렬될 가능성도 있다.미국 위스콘신주에 본사를 둔 모덱서스는 지난달 모딘 매뉴팩처링에서 사명을 바꾼 열관리 전문기",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "33402e40ffe3",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218142",
+      "date": "2026-12-05",
+      "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 AI의 재귀적 자기개선(RSI)이 이미 시작됐으며, 앞으로 12개월 동안의 결정이 인류의 미래를 좌우할 것이라고 밝혔다. AI가 자체 연구개발에 본격적으로 활용되면 기존의 지수적 성장을 넘어 성능 개선 속도 자체가 급격하게 빨라질 수 있다는 전망도 나왔다.술레이먼 CEO는 지난달 30일 공개된 '포워드 퓨처' 인터뷰에서 AI의 RSI가 시작됐느냐는 질문에 \"이미 시작됐다\"고 답했다.특히 MS에서도 모델 개발 과정 전반에 AI 에이전트를 활용하고 있다고 밝혔다. AI가 데이터를 생",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "f126517aa64e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218141",
+      "date": "2026-12-05",
+      "summary": "딥시크와 문샷 AI, 미니맥스 등 중국의 대표적인 AI 모델 개발사들이 피지컬 AI 개발에 본격적으로 나섰다. 대형언어모델(LLM) 개발 과정에서 축적한 추론과 멀티모달 기술을 로봇에 적용하려는 것으로, 중국의 강점인 로봇 제조 기술과 파운데이션 모델 기술의 결합이라는 점에서 주목된다.4일(현지시간) 파이낸셜타임스(FT)와 중국 제일재경, 차이징 등에 따르면, 중국의 주요 AI 모델 개발사들이 최근 로봇 제어와 체화 지능(Embodied Intelligence) 분야의 전문 연구인력 확보에 나섰다.딥시크는 공식 홈페이지에 멀티모달",
+      "keywords": [
+        "LLM",
+        "Robotics"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "5a290b4f1127",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218140",
+      "date": "2026-12-05",
+      "summary": "오픈AI가 독립적인 AI 안전성 검증을 위해 직접 선정한 외부 평가기관으로부터 접근 권한을 제한하고 있다는 비판을 받았다. 최첨단 AI 모델의 학습 과정까지 외부에 개방하겠다고 발표한 지 한달도 지나지 않아 평가의 독립성과 기업의 영업비밀 보호 문제가 충돌했다.테크크런치는 4일(현지시간) AI 안전성 평가 전문기관인 아폴로 리서치와 오픈AI가 차세대 모델의 평가 범위를 놓고 공개적으로 갈등을 빚고 있다고 보도했다.알렉스 마인케 아폴로 리서치 연구 책임자는 3일 X를 통해 오픈AI가 평가 범위를 \"단일 모델의 학습 과정 중 일부\"로",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "274f2b2007d3",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218139",
+      "date": "2026-12-05",
+      "summary": "스마트폰으로 촬영한 현실 공간을 편집 가능한 3D 모델로 재현하는 AI가 등장했다. 완성된 이미지를 여러 개의 레이어로 분리하는 모델과 전문가용 3D 생성 모델, AI 에이전트가 게임을 제작하고 테스트하는 서비스도 잇달아 공개됐다.■ 스마트폰 촬영만으로 현실 공간을 3D로 재현…스페이셜 '에코-3 메시'공간 지능 AI 스타트업 스페이셜(SpAItial)이 스마트폰으로 촬영한 공간을 편집 가능한 3D 모델로 변환하는 '에코-3 메시(Echo-3 Mesh)'를 공개했다.지난 10월 선보인 '에코-3'가 가우시안 스플래팅 기술을 활용해",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "75b67b2ec7dc",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218136",
+      "date": "2026-12-05",
+      "summary": "중국 AI 기업들이 미국의 수출 규제로 부족해진 컴퓨팅 자원을 확보하기 위해 엔비디아의 데스크톱용 GPU를 1000만개 이상 주문한 것으로 알려졌다. 엔비디아도 이를 활용한 AI 학습용 서버를 개발해 왔으나, 최근 젠슨 황 CEO 사태로 미국 의회의 감시가 강화되자 프로젝트를 보류했다.디 인포메이션은 2일(현지시간) 소식통 3명을 인용, 바이트댄스를 비롯한 중국 AI 기업들이 엔비디아의 데스크톱용 GPU를 대량으로 연결해 소형 AI 모델의 사전학습에 활용할 수 있다는 사실을 확인했다고 보도했다.중국 기업들이 주목하는 제품은 미국의",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "a2e42df356cc",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+      "date": "2026-12-05",
+      "summary": "찰스 3세 영국 국왕과 엔비디아, 오픈AI, 구글 딥마인드, 앤트로픽, 마이크로소프트, 아마존 등 주요 빅테크 기업들이 인간의 통제권과 책임을 핵심으로 하는 AI 개발 원칙을 발표했다. AI의 발전을 장려하되 중대한 결과를 초래하는 결정과 그에 따른 책임은 인간의 몫이라는 내용이다.찰스 3세는 4일(현지시간) 버킹엄궁에서 기업 및 정부 관계자들과 함께 '덤프리스 하우스 AI 원칙'을 공개했다. 지난 9월 스코틀랜드 덤프리스 하우스에서 열린 AI 업계 지도자들과의 회의를 바탕으로 마련한 것으로, 영국의 비영리 국제정책 연구기관인 디츨",
+      "keywords": [],
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "7e7466e7fb48",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 무엇이든 상상하는 것을 만들어 낼 수 있는 매트릭스 세상에서",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218138",
+      "date": "2026-12-05",
+      "summary": "글·그림 Dr. Alf",
+      "keywords": [],
+      "first_seen": "2026-12-06"
     },
     {
       "id": "4ae2b9b57a77",
@@ -225243,11 +226149,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-07",
-      "added": 74,
-      "total": 7090
-    },
-    {
       "date": "2026-09-08",
       "added": 96,
       "total": 7186
@@ -225691,6 +226592,11 @@
       "date": "2026-12-05",
       "added": 70,
       "total": 16009
+    },
+    {
+      "date": "2026-12-06",
+      "added": 64,
+      "total": 16073
     }
   ],
   "sources": {},
@@ -225968,85 +226874,96 @@
     {
       "week": "2026-W49",
       "keywords": {
-        "AI Agent": 90,
-        "Security": 44,
-        "Claude": 28,
-        "Coding": 24,
+        "AI Agent": 106,
+        "Security": 56,
+        "Claude": 36,
+        "Coding": 29,
         "GPT": 24,
-        "Open Source": 20,
-        "LLM": 16,
-        "SDK/API": 14,
-        "Automation": 13,
-        "Prompt": 10,
-        "Gemini": 8,
+        "Open Source": 22,
+        "LLM": 20,
+        "Automation": 18,
+        "SDK/API": 17,
+        "Prompt": 11,
+        "Gemini": 10,
         "Chatbot": 8,
+        "Developer Tools": 7,
         "Optimization": 7,
         "Generative AI": 6,
-        "Developer Tools": 6,
+        "Robotics": 5,
         "Vector DB": 4,
-        "Vibe Coding": 4,
         "Enterprise AI": 4,
+        "Vibe Coding": 4,
+        "Speech/Audio": 4,
         "Cloud/DevOps": 4,
         "AI Safety": 3,
         "Multimodal": 3,
-        "Speech/Audio": 3,
+        "Image AI": 2,
+        "Benchmark": 2,
         "Deployment": 2,
         "Vision": 2,
         "AI Coding": 2,
-        "Robotics": 2,
-        "Image AI": 2,
-        "Benchmark": 2,
         "Embeddings": 1,
         "Reasoning": 1,
-        "Fine-tuning": 1
+        "Fine-tuning": 1,
+        "MCP": 1
       }
     }
   ],
   "source_stats": {
+    "techcrunch": {
+      "total": 2787,
+      "recent_7d": 97,
+      "recent_30d": 81
+    },
     "geeknews": {
-      "total": 3241,
+      "total": 3261,
       "recent_7d": 160,
-      "recent_30d": 100
+      "recent_30d": 120
+    },
+    "hackernews": {
+      "total": 2382,
+      "recent_7d": 132,
+      "recent_30d": 112
+    },
+    "github_trending": {
+      "total": 489,
+      "recent_7d": 9,
+      "recent_30d": 9
     },
     "aitimes": {
-      "total": 4814,
-      "recent_7d": 193,
-      "recent_30d": 134
+      "total": 4829,
+      "recent_7d": 189,
+      "recent_30d": 149
     },
     "huggingface": {
       "total": 242,
-      "recent_7d": 15,
+      "recent_7d": 14,
       "recent_30d": 14
-    },
-    "techcrunch": {
-      "total": 2781,
-      "recent_7d": 91,
-      "recent_30d": 75
-    },
-    "hackernews": {
-      "total": 2363,
-      "recent_7d": 132,
-      "recent_30d": 93
-    },
-    "github_trending": {
-      "total": 487,
-      "recent_7d": 7,
-      "recent_30d": 7
     },
     "toss": {
       "total": 85,
       "recent_7d": 1,
       "recent_30d": 1
     },
-    "anthropic": {
-      "total": 82,
-      "recent_7d": 1,
-      "recent_30d": 1
-    },
     "openai": {
-      "total": 437,
-      "recent_7d": 16,
-      "recent_30d": 16
+      "total": 438,
+      "recent_7d": 17,
+      "recent_30d": 17
+    },
+    "meta_eng": {
+      "total": 54,
+      "recent_7d": 2,
+      "recent_30d": 2
+    },
+    "aws_ml": {
+      "total": 645,
+      "recent_7d": 2,
+      "recent_30d": 2
+    },
+    "anthropic": {
+      "total": 83,
+      "recent_7d": 2,
+      "recent_30d": 2
     },
     "google_ai": {
       "total": 95,
@@ -226073,11 +226990,6 @@
       "recent_7d": 1,
       "recent_30d": 1
     },
-    "meta_eng": {
-      "total": 54,
-      "recent_7d": 2,
-      "recent_30d": 2
-    },
     "deepmind": {
       "total": 92,
       "recent_7d": 3,
@@ -226087,11 +226999,6 @@
       "total": 63,
       "recent_7d": 1,
       "recent_30d": 0
-    },
-    "aws_ml": {
-      "total": 645,
-      "recent_7d": 2,
-      "recent_30d": 2
     },
     "yozm": {
       "total": 176,
@@ -226104,6 +227011,6 @@
       "recent_30d": 0
     }
   },
-  "last_updated": "2026-12-05",
-  "total_articles": 16009
+  "last_updated": "2026-12-06",
+  "total_articles": 16073
 }
