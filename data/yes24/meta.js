@@ -1,1 +1,1 @@
-window.YES24_META = {"last_date": "2026-12-07", "total_days": 338, "missing_days": 3};
+window.YES24_META = {"last_date": "2026-12-08", "total_days": 339, "missing_days": 3};
