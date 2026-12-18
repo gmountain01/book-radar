@@ -1,6 +1,430 @@
 {
   "articles": [
     {
+      "id": "aa114080021a",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "date": "2026-12-18",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "e4e38903430f",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "date": "2026-12-18",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "9003ce1b0ca1",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
+      "link": "https://news.hada.io/topic?id=39200&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Keycloak 인증 우회 및 계정 탈취 취약점",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "fa443261c727",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
+      "link": "https://news.hada.io/topic?id=39199&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함제품 시장 적합성(PMF)을 찾기 전에도 제품 사용 방식을 관찰하고 인터뷰할 사람을 빠르게 모으려는 목적이라면 광고비를 사용자 조사 비용으로 쓸 수 있음시리즈 A 기업에는 월 1만~5만 달러로 최소 두 달간 테스트할 것을 권하되, 실패해도 감당할 수 있는 범위에서 영업 주기와 자금 사정에 맞춰 조정함B2B SaaS와 AI 기업이라면 구매 의도가 검색어에 드러나는 Google 검색 광고와",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "01f99e99bfd2",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
+      "link": "https://news.hada.io/topic?id=39198&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Smart Bear를 매각하고 WP Engine에서 여러 회사를 인수한 제이슨 코언은 인수 제안이 한 번도 오지 않아도 계속 운영하고 싶은 회사를 만들라고 조언함매출과 이익이 꾸준히 늘면 창업자가 마음에 들지 않는 인수 제안을 거절할 수 있어 가격 협상에서 유리함대기업은 기존 영업망으로 신규 고객을 늘릴 수 있어도, 고객이 세 달 만에 떠나는 제품을 고치기는 어려움코언이 꼽은 우선순위는 고객 이탈을 줄이고, 기존 고객 매출을 늘리고, 창업자 없이도 회사가 돌아가게 하는 것임다만 경영에서 손을 떼기로 했거나 사업의 앞날을 …",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "868f17a7a6ff",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+      "link": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측하는 시계열 파운데이션 모델이번 버전에서는 과거 데이터만으로는 알 수 없는 미래의 사건이나 예정된 변화를 자연어로 설명해 예측에 반영 가능 예를 들어 “다른 리전으로 우회했던 트래픽이 1월 31일 정오부터 3시간에 걸쳐 복귀할 예정”이라고 알려주고 서버 CPU 수요를 예측LLM이 자연어 설명을 Chronos-3가 이해할 수 있는 조건으로 변환한 뒤 예측을 수행단일 시계열, 여러 변수 간의 관계를 고려하는 다변…",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "1f379438c1b1",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
+      "link": "https://news.hada.io/topic?id=39196&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM) 의 사용 경험을 Rust로 처음부터 새롭게 구현기존 IDM에 익숙한 다운로드 목록, 카테고리, 진행 상황 창, 브라우저 연동 기능 제공네트워크 연결이 끊기거나 프로그램이 종료돼도 중단된 지점부터 다운로드 재개동영상의 화질을 선택하거나 영상, 음원, 자막을 개별적으로 저장다운로드 대기열과 예약 기능으로 야간에 컴퓨터를 깨워 다운로드하고 완료 후 자동 종료Chrome, Edge, Firefox 등 브라우저 확장 프로그램과 87개 언어 지원Wind",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "7b524ee29f6a",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
+      "link": "https://news.hada.io/topic?id=39195&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 Realtime1-Mini의 핵심 모델 2종과 가중치를 공개상대가 “네, 네” 하고 맞장구를 치면 설명을 이어가고, 말을 끊고 질문하면 말을 멈추는 양방향 음성 대화 지원320ms마다 상대의 말이 끝났는지 판단해 답변을 미리 준비하고, 상대가 말을 이어가면 준비한 답변을 폐기함OpenAI Realtime API와 호환되며, 이용료는 세션 1시간당 1.20달러로 초 단위 과금한국어를 포함한 10개 언어에서 발화 종료와 맞장구 감지 성능을 측정했으며, 전체 통",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "a67d7d10a9ff",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
+      "link": "https://news.hada.io/topic?id=39194&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점을 발견보관함의 잠금이 풀려 있으면 웹페이지가 추천 메뉴의 높이 변화를 통해 이름과 이메일 주소, 카드 번호의 앞 4자리와 뒤 4자리를 추론할 수 있었음연구진이 테스트용 보관함에서 카드 3장의 번호 일부와 이메일 주소 하나를 알아내는 데 30초도 걸리지 않았음1Password는 카드 번호와 이름이 노출되는 문제를 수정했지만, 연구진이 재검증한 8.12.50.20에서도 기본 설정에서는 이메일 주…",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "5626d9ffa444",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Google 데스크톱 검색, 이제 결과 4페이지부터 로그인 요구",
+      "link": "https://news.hada.io/topic?id=39193&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Google이 12월 16일부터 데스크톱에서 검색 결과 4페이지로 넘어갈 때 계정 로그인을 요구함로그인하지 않아도 검색어마다 상위 30개 결과는 볼 수 있으며, 더 보려면 사람인지 확인하기 위해 로그인하라는 안내가 뜸로그아웃 상태로 검색 결과를 수집하는 SEO 순위 추적 도구 일부가 31~100위 데이터를 갱신하지 못함AccuRanker와 Keyword.com은 제한 직후 31~100위 키워드에 마지막으로 확인한 순위를 그대로 표시함Semrush는 유료 요금제에서 상위 100개 순위를 계속 추적했지만, 일부 검색 분석 서비스의 데이",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "219dcda7526b",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+      "link": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra로 재조립해 전체 종이 조각의 89.7% 를 배치함FBI는 앞서 Matchmaker 소프트웨어로 복원을 시도했으나, 전체 조각 중 배치한 비율은 24.7% 였음Astra로 스캔본에서 개별 조각을 분리하고 앞뒷면의 짝을 찾은 뒤, 여러 에이전트에 복원 작업을 분담함직원 명단에서 직함이 같은 두 조각의 배치 오류를 뒷면 대조로 찾아내 앞뒷면 정렬 오차를 436픽셀에서 약 3픽셀로 줄임복원 결과는 182개 패널로 공개했으며, 피해자 보호를",
+      "keywords": [
+        "AI Agent",
+        "GPT"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "34e1f14b52c8",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
+      "link": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Mistral이 NVIDIA와 공동 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash를 프리뷰로 공개함두 모델 모두 100만 토큰 컨텍스트와 한국어를 포함한 49개 언어를 지원하며, 텍스트와 이미지를 입력받고 도구를 호출할 수 있음Nano는 전체 파라미터 952억 개 중 토큰당 67억 개를 활성화하며, NVIDIA H100이나 H200 한 장에서 실행 가능Flash는 전체 4,221억 개 중 241억 개를 활성화하며, Mistral이 자사 PR 200건으로 만든 코딩 과제의 77% 를 해결함. Mistral Large",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "a65a9cc6b107",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+      "link": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Anthropic이 자사 과학자들과 Claude가 함께 세운 생물학 가설 270건을 Claude Conjectures에 공개함두 달간 수천 개의 Claude 에이전트가 공개 유전체·단백질 구조 데이터를 탐색하고 서로의 분석을 검토한 뒤, 과학자들이 실험할 가치가 있는 가설을 선별함상어의 뛰어난 후각을 설명할 새로운 수용체가 있는지, 유전 암호를 통상적인 염기 3개 대신 8개씩 읽는 사례가 있는지 등을 다룸Anthropic은 자체 실험에서 가설 4건을 뒷받침하는 예비 증거를 얻었으며, 공개한 가설 중에는 틀리거나 이미 알려진 내용도",
+      "keywords": [
+        "AI Agent",
+        "Claude"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "ee8ff4f34c91",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+      "link": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨주차장 차단기를 열어주는 AI 음성 에이전트가 멈추면서 새벽 1시 57분부터 오전 8시 12분까지 운전자들의 전화에 응답하지 못함평소 실제 통화 일부를 처리하던 Azure로 모든 전화를 전환하고, Firestore 에뮬레이터를 운영 환경에 투입해 정지 사실을 확인한 지 72분 만에 전화 서비스를 복구함Firestore 시점 복구 기능도 프로젝트에 접근",
+      "keywords": [
+        "AI Agent",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "e9f649d6e5ec",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+      "link": "https://news.hada.io/topic?id=39188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "b1040031929b",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+      "link": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "X.Org X 서버 26.1.0이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨macOS용 XQuartz에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨Rootless 모드의 프레임 그리기와 크기 조정 처리를 개선하고, 디스플레이 구성이 바뀌어도 창의 쌓임 순서를 유지하도록 수정함보안 정책을 변경해 단순 서버 충돌, 서비스 거부(DoS) 버그, 규격을 준수하지 않는 하드웨어 관련 문제를 보안 문제로 분류하지 않음Xor",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "ab7526fbba7f",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "겪어보지 못한 옛 인터넷이 그리운 이유 - xkcd 「인터넷 친구들」을 읽고",
+      "link": "https://news.hada.io/topic?id=39185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "나도 내 친구들도 포럼과 IRC가 중심이던 시절을 기억하지 못하는데, 요즘 들어 겪어보지 못한 옛 인터넷이 그리워짐글 하나 읽으려고 새 계정을 만들고, 프로젝트 공지 하나 보려고 또 다른 Discord 서버에 가입하는 일에 지친 탓인지도 모름주제별 포럼에 질문을 올리면 그 분야에 밝은 사람들이 보고, 10년이나 15년 뒤 같은 문제를 겪는 사람도 검색으로 답을 찾을 수 있음이메일과 IRC는 조용하고 Discord만 북적이는데도, 어쩐지 옛 인터넷이 훨씬 더 사람 사는 곳처럼 느껴짐직접 포럼을 열어도 친구들이 몇 사람과 연락하려고…",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "5d7b53a09248",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "OpenCode 2.6.0, Electron 대신 Rune으로 네이티브 데스크톱과 웹 UI 구현",
+      "link": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "OpenCode가 2.6.0에서 Electron과 SolidJS 기반 UI를 Rust와 Rune으로 다시 구현해 데스크톱 앱을 시작할 때 Chromium을 실행하지 않음OpenCode는 기존 Electron 버전보다 속도가 최대 100배 빨라지고 설치 파일 크기는 최대 40% 줄었다고 밝힘OpenCode가 Windows 작업 관리자에서 측정한 메모리 사용량은 CPU 메모리 최저 40MB, GPU 메모리 최저 90MB임다만 내장 브라우저 기능을 켜 두면 앱 실행 직후 약 134~186MB의 브라우저 엔진을 백그라운드에서 내려받음v2.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "4a88caa106e2",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+      "link": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정이 갑자기 비활성화돼 해결 방법을 찾고 있음SMS 인증이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함Google One에 전화로 문의하고 BBB에 민원도 제기했지만, 계정 복구 도구를 사용하라는 똑같은 답변만 받음OAuth로 로그인하던 여러 서비스에 접근할 수 없어 고가의 구독을 해지하지 못한 채 계속 요금이 청구되고 있음Google이 이런 사태를 막기 위해 어떤 조치를 취하고 있는지, 왜 Gemini 구독 계정과 이런 문제가 연관되는지 궁금함계정",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "213580ba3bb6",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
+      "link": "https://news.hada.io/topic?id=39181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-18",
+      "summary": "캐나다 하원이 상원이 추가한 주요 개인정보 보호 장치를 거부하고 합법적 접근법(Lawful Access Act) C-22를 통과시켰으며, 하원안이 최종안이 될 가능성이 높음공공안전부 장관은 디지털 서비스 사업자에게 감시 기능 구축을 요구하는 비밀 명령을 내리고 갱신할 수 있으며, 사업자는 명령 사실을 이용자에게 알릴 수 없음정부는 범죄 혐의 여부와 관계없이 사업자에게 모든 이용자의 위치와 통신 내역 등 메타데이터를 최대 6개월간 보관하도록 강제할 수 있음사업자가 서비스 보안을 위협하는 명령에 이의를 제기하기는 쉬워졌으나…",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "395c6cefe820",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "date": "2026-12-18",
+      "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 69\n# Comments: 44",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "133919637366",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
+      "date": "2026-12-18",
+      "summary": "Article URL: https://www.pi.website/blog/pi1\nComments URL: https://news.ycombinator.com/item?id=50945268\nPoints: 50\n# Comments: 8",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "bccd4b4a288c",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "google-gemini/gemini-skills — Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "date": "2026-12-18",
+      "summary": "Skills for the Gemini API, SDK and model/agent interactions Python",
+      "keywords": [
+        "AI Agent",
+        "Gemini",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "09f8f4783352",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "commaai/openpilot — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "link": "https://github.com/commaai/openpilot",
+      "date": "2026-12-18",
+      "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. Python",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "f41bd8047bb8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "메타, 실시간 음성 API 공개...구글 최고 모델 비용 6분의 1",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218587",
+      "date": "2026-12-18",
+      "summary": "메타가 개인용 AI 에이전트 '뮤즈(Muse)'에 적용해 온 실시간 음성 모델을 외부 기업과 개발자에게 유료로 제공하기 시작했다. 음성 대화 성능 평가에서 구글의 최고 성능 모델에 근접하면서 비용은 6분의 1 수준으로 낮춘 것으로, 가격 경쟁력을 앞세워 기업용 AI 에이전트 시장 공략에 나섰다.메타는 17일(현지시간) 공식 블로그를 통해 음성 대 음성(Speech-to-Speech) 모델 '뮤즈 리얼타임 보이스(Muse Realtime Voice)'를 메타 모델 API로 공개했다. 음성 AI 개발 플랫폼인 라이브킷(LiveKit)과",
+      "keywords": [
+        "AI Agent",
+        "SDK/API",
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "8183889278ed",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "산은·현대차, 국내 첫 2.2조 GPU 금융약정...\"사용료로 대출 상환\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218586",
+      "date": "2026-12-18",
+      "summary": "한국산업은행이 현대차그룹의 피지컬 AI 인프라 구축에 필요한 2조2000억원 규모 GPU 금융을 주선하고 약정을 맺었다. GPU 사용료를 상환재원으로 하는 프로젝트파이낸싱(PF) 방식의 GPU 금융약정(파이낸싱)이 국내에서 실제로 체결된 것은 이번이 처음이다.산업은행은 현대차그룹의 'AI 컴퓨팅 인프라 구축(GPU 컴퓨팅서비스) 사업'에 대한 금융주선과 금융약정 체결을 마쳤다고 18일 밝혔다. 이 사업은 현대차그룹이 새만금 약 34만평 부지에 총 9조원을 들여 AI 데이터센터와 로봇, 에너지, 태양광발전 시설 등을 짓는 'RH(Ro",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "54eba2b20fab",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "미국 캘리포니아, 내년부터 신규 태양광·연계 배터리에 재산세 부과 예정",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218591",
+      "date": "2026-12-18",
+      "summary": "미국 캘리포니아주에서 1980년 도입된 태양광 설비의 재산세 혜택이 내년 1월1일 종료될 예정이다. 현행법대로라면 신규 태양광 설비와 연계 배터리 설치에 따른 재산세 부담이 발생하게 된다.캘리포니아주 의회 입법 기록에 따르면 태양광 재산세 혜택 연장 법안(AB 2389)은 지난 11월30일(현지시간) 추가 조치 없이 처리 절차가 종료됐다. 앞서 법안은 지난 5월 하원 세출위원회에서 표결에 부쳐지지 못했다.이 제도는 태양광 설비 설치에 따른 부동산의 재산세 산정용 평가액 증가를 막는 방식이다. 1995년부터 1998년까지 운영이 중단",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "91584292982d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[AI리더의 서가] AI 네이티브",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218284",
+      "date": "2026-12-18",
+      "summary": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을 제시합니다. 지능 기반 경쟁에서 벗어나 안목, 통찰, 신념, 용기 같은 인간만의 역량으로 새로운 격차를 만드는 방법을 제안합니다.상세보기 연말 사업계획 시즌에는 임원과 팀장이 함께 읽을 AI 책을 묻는 문의가 늘어난다. 내년 계획서에 AI 과제를 올려야 하는 시기이기 때문이다. 이 시기에 권할 경영서로 한빛비즈가 지난 11월",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "f3a64169091d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+      "date": "2026-12-18",
+      "summary": "지난 몇년간 AI로 인해 대규모 실업 사태가 발생할 것이라는 전망이 잇따랐습니다. 하지만 '챗GPT'가 등장한 지 4년이 지난 지금도 미국의 전체 고용 통계에서는 AI로 인한 뚜렷한 실업 증가가 확인되지 않고 있습니다.사실 증기기관이나 전기, 컴퓨터, 인터넷 등 산업의 판도를 바꾼 기술들도 노동시장을 재편하기까지는 상당한 시간이 걸렸습니다. 이런 점에서 생성 AI가 등장한 지 4년이라는 시간은 결코 길지 않습니다.이런 가운데 앤트로픽이 15일(현지시간) '언더커런츠(Undercurrents·수면 아래의 흐름)'라는 제목의 경제 보고",
+      "keywords": [
+        "GPT",
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "ce0913ceb774",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+      "date": "2026-12-18",
+      "summary": "앤트로픽이 컴퓨터의 각종 소프트웨어와 웹사이트에서 음성으로 글을 작성하고 편집할 수 있는 기능을 출시했다. 클로드를 특정 앱에 한정되지 않는 범용 AI 음성 입력 도구로 발전시킨 것으로, 오픈AI와 구글에 이어 음성 기반 AI 인터페이스 경쟁에 본격적으로 뛰어들었다.앤트로픽은 17일(현지시간) 공식 홈페이지를 통해 클로드 데스크톱 앱에 음성 기반 글쓰기 기능인 '퀵 라이트(Quick Write)'를 베타로 출시했다고 밝혔다.클로드 데스크톱 앱을 설치하거나 최신 버전으로 업데이트한 뒤 설정에서 기능을 활성화하면 이용할 수 있다. 워드",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "3eb3cb7f6a65",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -668,6 +1092,1133 @@
         "Security"
       ],
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "74d9d3042ad3",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "source_type": "vendor",
+      "icon": "🟢",
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-17",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "2e94190f1c15",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "source_type": "vendor",
+      "icon": "🟢",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "keywords": [
+        "Automation",
+        "GPT",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "659b5fc02768",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "source_type": "vendor",
+      "icon": "🔵",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "date": "2026-12-17",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "keywords": [
+        "Multimodal"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "68f78e444117",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "source_type": "vendor",
+      "icon": "🔵",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "date": "2026-12-17",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "f5b26058b040",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "source_type": "vendor",
+      "icon": "🔵",
+      "title": "What artists taught us about creative tools in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "date": "2026-12-17",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "757955c213b1",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "source_type": "vendor",
+      "icon": "🤗",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "date": "2026-12-17",
+      "summary": "",
+      "keywords": [
+        "AI Agent",
+        "Fine-tuning"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "ee648e07b25f",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "source_type": "vendor",
+      "icon": "🤗",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "5482f6c50272",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "source_type": "vendor",
+      "icon": "🤗",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-17",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "02f8206eb573",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "source_type": "vendor",
+      "icon": "🤗",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "13bea05a421d",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "source_type": "vendor",
+      "icon": "🤗",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "date": "2026-12-17",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "2feba17a6c35",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "source_type": "vendor",
+      "icon": "🟠",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "date": "2026-12-17",
+      "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "0e244ef2e150",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "source_type": "vendor",
+      "icon": "🟠",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "date": "2026-12-17",
+      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "keywords": [
+        "AI Agent",
+        "Claude",
+        "Coding"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "1d2a34e6216f",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "source_type": "vendor",
+      "icon": "🟠",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "date": "2026-12-17",
+      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's co",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "f19167456fff",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "source_type": "vendor",
+      "icon": "🟠",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "date": "2026-12-17",
+      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network t",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "7e98a55f7ac7",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "source_type": "vendor",
+      "icon": "🟠",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "date": "2026-12-17",
+      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA,",
+      "keywords": [
+        "Automation",
+        "Optimization"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "ac1ae114f935",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "source_type": "vendor",
+      "icon": "🟠",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "date": "2026-12-17",
+      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, a",
+      "keywords": [
+        "AI Agent",
+        "Fine-tuning"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "29d6ec251e88",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "date": "2026-12-17",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "0ce5ba104633",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "date": "2026-12-17",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "keywords": [
+        "Chatbot"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "8c70de63a4c0",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "date": "2026-12-17",
+      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "ea513bf8890b",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "date": "2026-12-17",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "f06ee808a040",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "date": "2026-12-17",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "18966823ae06",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "date": "2026-12-17",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "292e3077781c",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "date": "2026-12-17",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "b67c4948b15b",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "date": "2026-12-17",
+      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "bf4e9cd2fa84",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "2026-12-17",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "d20e4172c58e",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "date": "2026-12-17",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "keywords": [
+        "Coding"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "af6887151699",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "date": "2026-12-17",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "keywords": [
+        "Developer Tools",
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "591d6cee62db",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "date": "2026-12-17",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "keywords": [
+        "Claude",
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "a69c944cc2bd",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "date": "2026-12-17",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "0976c2cca946",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "date": "2026-12-17",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "81c87904e28b",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "date": "2026-12-17",
+      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "keywords": [
+        "Developer Tools"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "fdd464995a7d",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "date": "2026-12-17",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "keywords": [
+        "AI Agent",
+        "Automation"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "e194ab0361d0",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "date": "2026-12-17",
+      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "44103e9a9d1a",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "date": "2026-12-17",
+      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "885ba9d38533",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "PgBouncer 1.26.2, 비밀번호 'md5'로 로그인할 수 있는 취약점 등 CVE 10건 수정",
+      "link": "https://news.hada.io/topic?id=39180&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-17",
+      "summary": "PgBouncer 1.6.0부터 1.26.1까지 auth_query가 비밀번호로 NULL을 반환하면 문자열 md5를 실제 비밀번호로 저장하고 인증을 허용하는 취약점이 있었음비밀번호가 만료됐거나 설정되지 않은 계정이 영향을 받았으며, SCRAM-SHA-256 인증을 사용해도 취약했고 기존 비밀번호 만료 관련 보안 패치도 무력화됨LDAP 인증 규칙을 잘못 적용하거나 SCRAM 인증에서 빈 비밀번호로 로그인을 허용하는 별도의 인증 우회 취약점도 수정함트랜잭션 및 구문 단위 풀링에서는 유효한 계정 하나만으로 다른 데이터베이스에서 다른 사용",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "ea2996bdb21b",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "iOS의 ‘시스템 데이터’에서 뭐가 이렇게 많은 용량을 차지할까?",
+      "link": "https://news.hada.io/topic?id=39179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-17",
+      "summary": "Apple의 디스크 공간 진단 프로파일을 설치하면 시스템 데이터에 포함된 파일까지 iPhone의 저장 공간 사용량을 파일별, 폴더별로 확인할 수 있음iOS 18을 사용 중인 iPhone 14 Pro에서 약 4개월마다 시스템 데이터가 10GB에서 50GB로 증가하는 현상이 반복됨파일 시스템 메타데이터를 분석한 결과, 삭제됐어야 할 Google Photos 캐시 사본 435개가 약 34GB를 차지하고 있었음Google Photos가 캐시 파일에 설정한 변경 불가 또는 추가 전용 플래그 때문에 커널이 파일 삭제를 거부한 것으로 보임캐시",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "63c2273d9e22",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "link": "https://github.com/FedNazar/KittenRed",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://github.com/FedNazar/KittenRed\nComments URL: https://news.ycombinator.com/item?id=50944081\nPoints: 50\n# Comments: 14",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "5e48497aa673",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://lukstei.com/dsh-plugins/\nComments URL: https://news.ycombinator.com/item?id=50943885\nPoints: 44\n# Comments: 5",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "76ab1ffc133c",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+      "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050\nComments URL: https://news.ycombinator.com/item?id=50942882\nPoints: 42\n# Comments: 28",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "8da9f95109b2",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "link": "https://www.workatastartup.com/jobs/131519",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://www.workatastartup.com/jobs/131519\nComments URL: https://news.ycombinator.com/item?id=50942629\nPoints: 0\n# Comments: 0",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "e6d3cc5cef89",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "date": "2026-12-17",
+      "summary": "https://cert.europa.eu/publications/security-advisories/2026...\n\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 292\n# Comments: 77",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "fa37c7bfddd2",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/\nComments URL: https://news.ycombinator.com/item?id=50942178\nPoints: 189\n# Comments: 23",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "4d8984ea47a6",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "link": "https://whiteboard.build/",
+      "date": "2026-12-17",
+      "summary": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down t",
+      "keywords": [
+        "Coding",
+        "Video AI"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "8c319b239d83",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/\nComments URL: https://news.ycombinator.com/item?id=50940786\nPoints: 110\n# Comments: 38",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "042321c8f694",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 1044\n# Comments: 284",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "5070aa3e3b2c",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 357\n# Comments: 176",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "1da01f9206da",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Go 1.28 Release Candidate is released",
+      "link": "https://go.dev/doc/go1.28",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://go.dev/doc/go1.28\nComments URL: https://news.ycombinator.com/item?id=50938897\nPoints: 173\n# Comments: 71",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "2a5f7e9909c8",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 511\n# Comments: 299",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "afe5173785e9",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 833\n# Comments: 486",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "b36d952bf6a4",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Bill C-22's passage is a generational mistake",
+      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "date": "2026-12-17",
+      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...Related ongoing threads:Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "1dd971f7c9e2",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "link": "https://news.ycombinator.com/item?id=50936177",
+      "date": "2026-12-17",
+      "summary": "Hey,Long time lurker here.I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't w",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "814a543f33d1",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\nComments URL: https://news.ycombinator.com/item?id=50936130\nPoints: 228\n# Comments: 91",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "c83552d3dda3",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "BX3D Engine for NES",
+      "link": "https://www.bxfoundry.com/bx3d/",
+      "date": "2026-12-17",
+      "summary": "https://x.com/benjedwards/status/2133306912720486587\n\nComments URL: https://news.ycombinator.com/item?id=50935913\nPoints: 125\n# Comments: 16",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "cd9023590d81",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "date": "2026-12-17",
+      "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt\nComments URL: https://news.ycombinator.com/item?id=50934614\nPoints: 293\n# Comments: 307",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "91af6cc7150d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+      "date": "2026-12-17",
+      "summary": "앤트로픽이 코딩 에이전트와의 상호작용을 텍스트 입력에서 실시간 음성 대화로 확장했다. 개발자가 자연어로 작업을 지시하면 AI가 이를 수행하고 음성으로 결과를 전달하는 방식으로, 개발 환경에서도 대화형 AI 에이전트 활용이 본격화하는 모습이다.앤트로픽은 16일(현지시간) 코딩 에이전트 '클로드 코드(Claude Code)'에 음성 대화 기능을 추가했다고 밝혔다. 웹과 데스크톱 앱에서 세션 화면의 '클로드와 대화하기(Talk to Claude)'를 선택하면 음성 대화를 시작할 수 있다. 사용자가 구현할 기능이나 수정 사항을 말하면 클로",
+      "keywords": [
+        "AI Agent",
+        "Claude",
+        "Coding"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "091818255d40",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+      "date": "2026-12-17",
+      "summary": "메타가 개인용 AI 서비스 '뮤즈(Muse)'에 새로운 이미지·동영상 생성 모델을 도입했다. 영상 생성 시간을 기존의 3배인 최대 30초로 늘리고, 여러 장면을 연결하거나 기존 영상을 정밀하게 편집할 수 있도록 했다.메타는 16일(현지시간) 공식 블로그를 통해 이미지 생성 모델 '뮤즈 이미지 2(Muse Image 2)'와 동영상 생성 모델 '뮤즈 비디오 2(Muse Video 2)'를 동시에 공개했다.뮤즈 비디오 2는 720p 해상도로 4~30초 분량의 동영상을 생성하고 영상에 맞춰 음향을 동기화할 수 있다. 생성한 영상에 후속",
+      "keywords": [
+        "Image AI",
+        "Video AI"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "1bcff900bcf3",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+      "date": "2026-12-17",
+      "summary": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다. 사용자의 말이 끝날 때까지 기다리지 않고 대화 도중에도 맞장구를 치거나 주변 상황에 따라 먼저 말을 건네는 등 사람처럼 자연스럽게 대화할 수 있다는 것이 특징이다.구글은 16일(현지시간) 공식 블로그를 통해 실시간 대화 모델 '제미나이 라이브 1(Gemini Live 1)'과 '제미나이 라이브 듀플렉스 1(Gemini Live Duplex 1)'을 공개했다.제미나이 라이브 1은 대규모 음성 에이전트 서비스에 최적화한 모델로, 70개 이상의 언어와 2000",
+      "keywords": [
+        "AI Agent",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "67917866574e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218578",
+      "date": "2026-12-17",
+      "summary": "알리바바가 720p 영상을 3분 이상 실시간으로 생성하는 월드 모델을 공개했다. 영상 생성 도중에도 사용자가 원하는 내용을 입력하면 빠르면 1초 만에 등장인물의 행동이나 주변 환경을 바꿀 수 있다.알리바바는 15일(현지시간) 공식 발표를 통해 실시간 상호작용을 지원하는 월드 모델 '해피오이스터 1.5(HappyOyster 1.5)'를 공개했다.자연어 프롬프트나 이미지를 입력하면 가상 세계를 구성하고 이를 실시간 영상으로 제공한다. 사용자가 완성된 영상을 감상하는 데 그치지 않고 게임처럼 가상 세계를 탐험하거나 영화감독처럼 장면을 연",
+      "keywords": [
+        "Prompt"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "f9ab978dc6e7",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218579",
+      "date": "2026-12-17",
+      "summary": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다. 최대 8K 텍스처를 지원하는 3D 생성 모델 '시드3D(Seed3D) 3.0'도 출시하며 전문 콘텐츠 제작 기능을 강화하고 있다.바이트댄스는 16일(현지시간) 중국 상하이에서 열린 볼케이노 엔진 콘퍼런스에서 시댄스 2.6을 공개했다.고품질 영상 제작을 위한 플래그십과 빠른 영상 제작에 초점을 맞춘 플래시 등 두 가지 버전으로 제공한다. API도 공개할 예정이다.바이트댄스는 전작인 시댄스 2.5와 비교한 자체 평가에서 영상 편집과 확장, 창의성, 참조 이미",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "683276b3d3d2",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218581",
+      "date": "2026-12-17",
+      "summary": "미국 캘리포니아 경찰이 도난당한 대형 화물 트럭 2대에서 2억달러(약 2700억원) 이상의 엔비디아 반도체를 회수했다. 경찰은 용의자 2명을 체포했으며, 연방수사국(FBI)도 수사에 참여하고 있다.캘리포니아주 폰태나 경찰은 15일(현지시간) 소셜미디어 X를 통해 화물 절도 전담 수사팀이 엔비디아 반도체를 실은 도난 차량 2대를 찾아냈다고 밝혔다.경찰은 지난 9일 화물 트럭 도난 신고를 받고 출동해 고속도로에서 달아나던 차량을 붙잡았다. 이후 추가 수사를 통해 또 다른 도난 트레일러를 찾아냈다.체포된 용의자 2명은 중절도 혐의로 기소",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "9b6ea4dc6285",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218576",
+      "date": "2026-12-17",
+      "summary": "국산 AI 반도체가 공공 CCTV 1만7600여 대에 적용돼 재난·사고 관제에 투입됐다. 공공 영상관제 현장에 국산 신경망처리장치(NPU)를 대규모로 도입한 첫 사례이다.과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 17일 '국산 NPU 기반 AI CCTV 전환' 사업 성과 보고회를 열고 3개 국산 NPU를 적용한 성과를 공개했다. NPU는 사람의 뇌 신경망을 모방해 AI 연산을 효율적으로 처리하는 반도체다.과기정통부는 공모를 거쳐 3개 수요기관(경상남도·울산광역시·한국도로공사 등)을 선정하고, 각 관제센터에 리벨리온·딥엑스·",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "4e672d3ad072",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218577",
+      "date": "2026-12-17",
+      "summary": "오픈AI와 앤트로픽이 잇달아 공개한 수학 난제 해결 성과에 대해 수학자들이 본격적인 검증에 나섰다. 매사추세츠공과대학교(MIT) 교수가 AI의 증명을 컴퓨터로 검증한 데 이어 필즈상 수상자인 테렌스 타오 캘리포니아대학교 로스앤젤레스(UCLA) 교수는 AI가 제시한 해법을 설명하는 35페이지 분량의 논문을 공개했다.앤드루 서덜랜드 MIT 수학과 교수는 16일(현지시간) 클로드를 활용한 abc 추측과 보이타 추측 관련 연구의 41개 수학 명제에 대한 독립 검증 결과를 공개했다.이는 지난 7일 수학자 레벤트 알푀게 등이 발표한 연구 성과",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "30183046fc16",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218575",
+      "date": "2026-12-17",
+      "summary": "로봇 AI 스타트업 피지컬 인텔리전스(Physical Intelligence)가 전작 대비 작업 지속 시간을 10배 이상 늘린 로봇 파운데이션 모델 '파이1(π1)'을 공개했다. 이와 함께 206억달러(약 28조원)의 기업가치를 인정받아 15억달러(약 2조원) 이상의 투자도 유치한 것으로 알려졌다.피지컬 인텔리전스는 16일(현지시간) 공식 블로그를 통해 이미지와 영상, 언어는 물론 로봇의 실제 동작 데이터까지 통합해 학습한 파이1을 공개했다.기존에는 사전학습된 비전언어모델(VLM)에 로봇 제어 기능을 추가하는 방식이 일반적이었지만,",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "703226dc76f4",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218580",
+      "date": "2026-12-17",
+      "summary": "내년 1월 미국 하원 다수당이 되는 민주당이 AI 규제의 기본 방향을 담은 'AI 권리장전(AI Bill of Rights)'을 공개했다. 첨단 AI 모델의 안전성 검사 의무화는 물론 일자리 보호와 AI 토큰 과세, 데이터센터 건설 규제까지 광범위한 입법을 추진한다.하킴 제프리스 차기 하원의장은 16일(현지시간) 공식 발표를 통해 하원 민주당 AI·혁신경제위원회가 마련한 10개 정책 원칙을 공개했다. 내년 1월 출범하는 새 의회에서 결의안으로 상정하고 이를 토대로 구체적인 규제 법안을 마련할 계획이다.핵심은 첨단 AI 모델에 대한",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "659ef456ea48",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "티머니모빌리티 \"PG 내부 시스템 해킹…교통서비스 영향·금전 피해 없어\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218574",
+      "date": "2026-12-17",
+      "summary": "티머니모빌리티의 전자지급결제대행(PG) 관리자 시스템이 외부 공격을 받아 결제내역과 가맹점·임직원 정보가 유출됐다.티머니모빌리티는 17일 공식입장을 내고 지난 14일 가맹점 결제내역 조회·정산용 내부 시스템 'PG관리자웹'에 대한 외부 침해사고를 인지했다고 밝혔다. 회사는 즉시 공격 접근 경로를 차단하고 해당 시스템을 중지하는 등 긴급 보안 조치를 실시했다.티머니모빌리티는 교통카드 '티머니'를 발행·운영하는 티머니가 지난해 4월 모빌리티와 부가가치통신망(VAN)·PG 사업 부문을 물적분할해 세운 자회사이다.현재까지 확인된 유출 정보",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "555819e65e53",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "GPT-6.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218573",
+      "date": "2026-12-17",
+      "summary": "오픈AI의 최신 AI 모델 'GPT-6.3 아스트라'가 스마트폰 화면이 보이지 않는 영상에서 사용자의 손가락 움직임을 분석해 비밀번호를 추정했다. 5건의 실험 중 4건에서 정답을 후보군에 포함했다.AI 테스트 플랫폼 디자인아레나(DesignArena)를 운영하는 인텔리전스(Intelligence)는 15일(현지시간) X를 통해 GPT-6.3 아스트라의 비밀번호 추정 실험 영상을 공개했다.맥북 웹캠으로 촬영한 5개 영상에는 스마트폰 뒷면과 사용자의 손가락 움직임만 담겼다. 모델은 각 영상에서 최대 10개의 4자리 PIN 후보를 제시했",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "5be0d09ba30f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[게시판] 일레븐랩스, 자체 에이전트에 메모리·루틴 기능 추가 등 단신",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218572",
+      "date": "2026-12-17",
+      "summary": "■ 일레븐랩스는 음성 및 채팅 에이전트 플랫폼 '일레븐에이전트'에 '메모리(Memory)'와 '루틴(Routines)' 기능을 추가했다고 밝혔다. 고객과의 대화에서 얻은 정보를 기록해 다음 대화에 활용하는 메모리는 프라이빗 베타로, 대화 전후 업무를 자동으로 처리하는 루틴은 퍼블릭 베타로 제공된다. 이번 기능으로 이전 대화 맥락을 기반으로 상담을 진행해 반복 설명을 줄이고, 문제 해결 속도를 높일 수 있다.■ 달파(대표 김도균)는 데이터브릭스 컨설팅·시스템 통합(C&SI) 파트너 프로그램에 합류하고, 아마존웹서비스(AWS) 파트너",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "e99c204a3f28",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218571",
+      "date": "2026-12-17",
+      "summary": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다. 앤트로픽이 '모델 컨텍스트 프로토콜(MCP)'을 통해 AI와 소프트웨어의 연결을 표준화한 데 이어 물리적 장비에서도 공통 규격 마련에 나선 것이다.앤트로픽은 16일(현지시간) 반도체 설계 기업 Arm과 '모델 하드웨어 표준(MHS·Model Hardware Standard)'을 공동 개발하고 있다고 밝혔다.양사는 지난 1년간 하워드 휴스 의학연구소(HHMI) 자넬리아 연구 캠퍼스와 함께 MHS를 개발해 왔다. 지난 8월27일",
+      "keywords": [
+        "AI Agent",
+        "MCP"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "556b7d3f7b26",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218570",
+      "date": "2026-12-17",
+      "summary": "구글이 답변을 문장으로 생성하는 대신 정해진 질문에 대한 판단 결과를 확률이나 점수로 반환하는 AI 모델의 신제품을 공개했다. 지난달 첫 모델 출시 이후 구글 내부와 외부 개발자들의 누적 판단 요청이 300억건을 넘어선 가운데 성능과 속도를 높인 후속 모델을 내놓았다.구글은 15일(현지시간) 공식 블로그를 통해 멀티모달 판단 전용 모델 '제미나이 디시전 2(Gemini Decision 2)'를 공개했다.일반적인 생성 AI와 달리 판단 전용 모델은 상품이나 문서, 이미지 등을 정해진 기준에 따라 빠르게 분류하고 평가하는 데 특화됐다.",
+      "keywords": [
+        "Gemini",
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "4b0367f789eb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "\"공격자는 AI 무기·방어자는 재래식...제2  LG엔솔 사태 막아야\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218560",
+      "date": "2026-12-17",
+      "summary": "LG에너지솔루션 셧다운 사태와 같은 피해를 최소화하기 위해서는 AI 보안을 CEO의 경영 의제로 끌어 올리고, 나아가 국가 차원의 대응 체계로까지 확대해야 한다는 지적이 제기됐다.오픈AI가 17일 ‘방어자의 시간’을 주제로 연 기자회견 패널 토론에는 이 같은 내용을 골자로 한 현실 진단과 대응전략이 논의됐다. 토론에는 박용규 한국인터넷진흥원(KISA) 디지털위협대응본부장과 권헌영 고려대학교 정보보호대학원 교수, 노광빈 삼성SDS 보안사업팀 상무가 패널로 참여했다.박용규 본부장은 AI 도입 성과로 속도·범위·효율성을 꼽았다. 박 본부",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "d0088b00899d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "현대차그룹, 현대오토에버 수장에 SDS 출신 AI 전문가 신계영 부사장 영입",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218559",
+      "date": "2026-12-17",
+      "summary": "현대자동차그룹이 그룹의 IT 사업을 맡은 현대오토에버의 새 대표로 삼성SDS 출신 생성형 AI 전문가를 영입했다. AX와 소프트웨어 중심 차량(SDV) 전환에 속도를 내기 위한 인사로 풀이된다.현대차그룹은 17일 2026년 정기 임원인사를 실시하고 신계영 부사장을 현대오토에버 대표이사로 영입했다고 밝혔다.1974년생인 신 부사장은 미국 버지니아공대에서 산업시스템공학 박사 학위를 받았다. 이후 삼성전자 책임연구원을 거쳐 삼성SDS에서 팩토리자동화팀장, 제조지능화팀장, 클라우드서비스사업부 Gen.AI사업팀장, AX센터 AI사업팀장 등을",
+      "keywords": [
+        "Automation",
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "866c72a895de",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "유모스원, 지능형 창고 관리 솔루션 '잇스탁' 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218567",
+      "date": "2026-12-17",
+      "summary": "유모스원(대표 최형욱)은 창고 관리, 화물 운송, 차량 관제, 기업 셔틀 등 4개 서비스를 묶은 물류·모빌리티 통합 브랜드 '잇'을 공개하고 지능형 창고 관리 솔루션(WMS) '잇스탁 1.0'을 정식 출시했다고 17일 밝혔다.유모스원은 지난 2025년말 차량관제 기업 유비퍼스트대원과 모비아가 합병해 출범한 뒤 지난 7월 현대차그룹의 포티투닷(42dot)으로부터 유모스(UMOS) 사업부를 넘겨 받았다.사업 통합 이후 첫 선을 보인 통합 브랜드 잇은 '모든 이동을 잇다'는 슬로건 아래 현장마다 흩어진 운영 데이터를 연결하겠다는 취지를",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "4a4efa15b2a7",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제'",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218568",
+      "date": "2026-12-17",
+      "summary": "메타가 내년 1월부터 직원별로 월간 AI 토큰 사용 예산을 책정한다. 올해 초만 해도 AI 활용도를 인사 평가에 반영하며 사용을 독려해 사내에 '토큰맥싱' 열풍까지 불었던 메타가 불과 1년 만에 비용 관리에 나섰다는 점에서 눈길을 끈다.디 인포메이션은 16일(현지시간) 앤드류 보스워스 메타 최고기술책임자(CTO)와 페드로 카나후아티 엔지니어링 부사장이 직원들에게 보낸 내부 메모를 인용해 이같이 전했다.이에 따르면 메타는 내년 1월부터 정규직 직원을 엔지니어링과 제품·디자인 등 5개 직군으로 나눠 월간 AI 사용 예산을 배정한다. 같",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "3690eb442cf4",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "구글, '제미나이 노트북'에 음악·효과음 추가...맞춤형 오디오 제작",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218566",
+      "date": "2026-12-17",
+      "summary": "구글이 AI 기반 자료 분석 도구 '제미나이 노트북(Gemini Notebook)'에 음악과 효과음을 활용한 오디오 콘텐츠 제작 기능을 추가했다. 기존 팟캐스트 형태의 음성 요약을 넘어 사용자가 제공한 자료를 다큐멘터리와 외국어 수업 등 다양한 오디오 프로그램으로 제작할 수 있게 됐다.구글은 16일(현지시간) 공식 블로그를 통해 '몰입형 오디오 개요(Immersive Audio Overviews)' 기능을 베타 출시했다고 밝혔다.기존 오디오 개요는 두 AI 진행자가 자료의 내용을 대화 형식으로 설명하거나 핵심 내용을 짧게 요약하는",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "e70c937773bb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "메타, AI 안경에 에이전트 '뮤즈' 탑재...음성으로 작업까지 수행",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218553",
+      "date": "2026-12-17",
+      "summary": "메타가 개인용 AI 에이전트 '뮤즈(Muse)'를 스마트 안경에 탑재했다. 기존의 음성 대화와 사물 인식을 넘어 스마트폰을 꺼내지 않고도 일정 관리와 쇼핑, 문서 편집 등 다양한 작업을 맡길 수 있게 됐다.메타는 16일(현지시간) 공식 홈페이지를 통해 미국에서 AI 스마트 안경에 뮤즈를 베타 버전으로 제공한다고 밝혔다.사용자는 뮤즈에 직접 붙인 이름이나 \"헤이 메타(Hey Meta)\"라고 말해 뮤즈를 호출하고 음성으로 작업을 요청할 수 있다. 안경에 내장된 카메라와 마이크는 물론 다른 기기에서 나눈 대화 기록과 연결된 외부 서비스",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "0f5468ef7013",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "구글, 아동 개인정보 문제로 1.3조 합의...학교에 AI 검색 선택권",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218542",
+      "date": "2026-12-17",
+      "summary": "구글이 아동의 AI 서비스 이용과 개인정보 보호 문제를 둘러싸고 미국 연방거래위원회(FTC)와 10억달러(약 1조3500억원) 규모의 합의에 도달했다. 이에 따라 전 세계 초·중·고교와 학부모는 학생과 자녀가 사용하는 구글 검색의 AI 기능을 끌 수 있게 된다.로이터와 월스트리트저널(WSJ) 등은 16일(현지시간) 구글이 FTC가 제기한 아동 개인정보 보호법 위반 혐의를 해결하기 위해 10억달러를 지급하기로 했다고 전했다. 미국 아동 온라인 개인정보 보호법(COPPA) 관련 사안에서 역대 최대 규모의 합의금이다.FTC는 구글이 지난",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "f3961837ab09",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "\"군은 통제·민간은 운영”…네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218556",
+      "date": "2026-12-17",
+      "summary": "네이버클라우드(대표 김유원)가 자사 데이터센터 ‘각 세종’을 민·군 협력 AI 데이터센터(AIDC)의 참조(레퍼런스) 모델로 내세워 국가인공지능전략위원회에 센터 운영현황을 알렸다.네이버클라우드는 17일 세종시 ‘각 세종’을 방문한 국가인공지능전략위원회에 국방 AI 인프라의 새로운 모델로서 ‘민·군 협력 AIDC’를 소개했다고 밝혔다. 하정우 상근 부위원장 등 위원회 관계자들은 이날 각 세종의 GPU 클러스터와 전력·냉각 설비, 운영·관제 시설 등을 둘러 봤다.민·군 협력 AIDC는 민간 데이터센터와 클라우드 위에 군 전용 AI 학습",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "621af9c50ea7",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "머스크, 스페이스X 자체 AI 칩 개발설 부인...로이터 보도에 \"사실 아니다\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218547",
+      "date": "2026-12-17",
+      "summary": "일론 머스크 CEO가 브로드컴과 자체 AI 반도체를 개발 중이라는 외신 보도를 부인했다. 그는 지난 8월에도 스페이스X의 AI 인프라에 엔비디아 칩만 사용하겠다는 방침을 밝힌 바 있다.로이터는 16일(현지시간) 소식통 2명을 인용해 스페이스X가 브로드컴과 AI 칩을 공동 개발 중이라고 전했다.그러나 머스크 CEO는 보도 직후 X에서 \"사실이 아니다\"라고 반박했다. 구체적으로 어떤 내용이 사실과 다른지는 설명하지 않았다.Not true— Elon Musk (@elonmusk) December 17, 2026앞서 로이터는 스페이스X가",
+      "keywords": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "6d3b8c51bf64",
+      "source": "toss",
+      "source_name": "토스",
+      "source_type": "corp",
+      "icon": "💙",
+      "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+      "link": "https://toss.tech/article/paper-zero-1",
+      "date": "2026-12-17",
+      "summary": "지점 없는 은행에 매일 도착하는 종이 서류를, 시스템이 받아 읽고 사람은 확인하게 바꿨어요.",
+      "keywords": [],
+      "first_seen": "2026-12-18"
     },
     {
       "id": "df51c18acb8e",
@@ -2312,6 +3863,21 @@
       "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\nComments URL: https://news.ycombinator.com/item?id=50921804\nPoints: 403\n# Comments: 182",
       "keywords": [],
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "b7b75e08df4b",
+      "source": "kakao",
+      "source_name": "카카오테크",
+      "source_type": "corp",
+      "icon": "💛",
+      "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+      "link": "https://tech.kakao.com/posts/856",
+      "date": "2026-12-16",
+      "summary": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다.\n지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 결과물입니다. 카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 맡...",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-18"
     },
     {
       "id": "0c48c9dde8e4",
@@ -241461,11 +243027,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-19",
-      "added": 116,
-      "total": 8400
-    },
-    {
       "date": "2026-09-20",
       "added": 88,
       "total": 8488
@@ -241909,6 +243470,11 @@
       "date": "2026-12-17",
       "added": 87,
       "total": 17151
+    },
+    {
+      "date": "2026-12-18",
+      "added": 110,
+      "total": 17261
     }
   ],
   "sources": {},
@@ -242185,99 +243751,102 @@
     {
       "week": "2026-W51",
       "keywords": {
-        "AI Agent": 100,
-        "Claude": 36,
-        "Security": 32,
-        "Open Source": 24,
-        "Coding": 21,
-        "GPT": 20,
+        "AI Agent": 119,
+        "Security": 50,
+        "Claude": 45,
+        "Gemini": 26,
+        "GPT": 26,
+        "Coding": 26,
+        "Open Source": 25,
+        "SDK/API": 22,
+        "Automation": 21,
         "LLM": 20,
-        "SDK/API": 19,
-        "Gemini": 17,
-        "Automation": 13,
-        "Generative AI": 9,
-        "Video AI": 9,
-        "MCP": 8,
-        "Prompt": 8,
-        "Speech/Audio": 7,
+        "Video AI": 12,
+        "MCP": 10,
+        "Speech/Audio": 10,
+        "Generative AI": 10,
+        "Prompt": 9,
         "Cloud/DevOps": 6,
+        "Robotics": 6,
         "AI Safety": 4,
-        "Robotics": 3,
-        "AI Coding": 2,
-        "Enterprise AI": 2,
-        "Vector DB": 2,
-        "Image AI": 2,
         "Framework": 2,
         "Vibe Coding": 2,
-        "Chatbot": 1
+        "AI Coding": 2,
+        "Enterprise AI": 2,
+        "Chatbot": 2,
+        "Vector DB": 2,
+        "Image AI": 2,
+        "Optimization": 1,
+        "Fine-tuning": 1,
+        "Developer Tools": 1
       }
     }
   ],
   "source_stats": {
-    "geeknews": {
-      "total": 3481,
-      "recent_7d": 160,
-      "recent_30d": 340
-    },
     "anthropic": {
       "total": 87,
       "recent_7d": 4,
       "recent_30d": 6
     },
-    "openai": {
-      "total": 463,
-      "recent_7d": 22,
-      "recent_30d": 42
+    "meta_eng": {
+      "total": 61,
+      "recent_7d": 4,
+      "recent_30d": 9
     },
     "techcrunch": {
-      "total": 2945,
+      "total": 2965,
       "recent_7d": 115,
-      "recent_30d": 239
+      "recent_30d": 259
+    },
+    "geeknews": {
+      "total": 3501,
+      "recent_7d": 160,
+      "recent_30d": 360
     },
     "hackernews": {
-      "total": 2599,
+      "total": 2619,
       "recent_7d": 158,
-      "recent_30d": 329
-    },
-    "aitimes": {
-      "total": 5117,
-      "recent_7d": 203,
-      "recent_30d": 437
-    },
-    "toss": {
-      "total": 90,
-      "recent_7d": 5,
-      "recent_30d": 6
-    },
-    "google_ai": {
-      "total": 109,
-      "recent_7d": 11,
-      "recent_30d": 19
-    },
-    "huggingface": {
-      "total": 263,
-      "recent_7d": 18,
-      "recent_30d": 35
-    },
-    "aws_ml": {
-      "total": 691,
-      "recent_7d": 22,
-      "recent_30d": 48
+      "recent_30d": 349
     },
     "github_trending": {
-      "total": 527,
-      "recent_7d": 24,
-      "recent_30d": 47
+      "total": 529,
+      "recent_7d": 19,
+      "recent_30d": 49
+    },
+    "aitimes": {
+      "total": 5147,
+      "recent_7d": 203,
+      "recent_30d": 467
+    },
+    "openai": {
+      "total": 465,
+      "recent_7d": 21,
+      "recent_30d": 44
+    },
+    "toss": {
+      "total": 91,
+      "recent_7d": 5,
+      "recent_30d": 7
+    },
+    "google_ai": {
+      "total": 112,
+      "recent_7d": 12,
+      "recent_30d": 22
+    },
+    "huggingface": {
+      "total": 268,
+      "recent_7d": 19,
+      "recent_30d": 40
+    },
+    "aws_ml": {
+      "total": 697,
+      "recent_7d": 26,
+      "recent_30d": 54
     },
     "daangn": {
       "total": 29,
       "recent_7d": 2,
       "recent_30d": 5
-    },
-    "meta_eng": {
-      "total": 61,
-      "recent_7d": 5,
-      "recent_30d": 9
     },
     "nvidia_ai": {
       "total": 250,
@@ -242285,9 +243854,9 @@
       "recent_30d": 23
     },
     "kakao": {
-      "total": 36,
+      "total": 37,
       "recent_7d": 4,
-      "recent_30d": 5
+      "recent_30d": 6
     },
     "lycorp": {
       "total": 64,
@@ -242315,6 +243884,6 @@
       "recent_30d": 0
     }
   },
-  "last_updated": "2026-12-17",
-  "total_articles": 17151
+  "last_updated": "2026-12-18",
+  "total_articles": 17261
 }
