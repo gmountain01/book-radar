@@ -1,6 +1,509 @@
 {
   "articles": [
     {
+      "id": "636a309d1ee5",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "통제 불능인 건 AI가 아니라 AI 기업의 CEO들이다",
+      "link": "https://news.hada.io/topic?id=40173&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "소셜 미디어 추천 알고리즘도 AI인데, 미래의 AI 재앙에 논의가 쏠리면서 이미 벌어진 피해는 뒷전으로 밀림필리핀 전 대통령의 국제형사재판에서 Facebook을 통한 선전이 ‘마약과의 전쟁’에 대한 대중의 지지를 부풀리고 비판을 잠재웠다는 증언이 나옴반면 Cambridge Analytica 스캔들 당시 9개국 의회가 해명을 요구하자 Facebook CEO는 출석과 답변, 자료 제출을 모두 거부함막연한 인류 멸망론과 달리, AI를 이용한 국가 기반 시설과 금융기관 공격은 이미 존재하는 도구와 과거 사건을 근거로 예측할 수 있는 위험임",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "2f7ed8d9adb0",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+      "link": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "2026년 들어 AI 코딩 에이전트는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망최근 Anthropic의 평판이 추락하면서 핵심 업무에서 한 업체에만 의존하는 게 얼마나 위험한지 새삼 실감함몇 주마다 더 뛰어난 모델이 나오고, 가중치 공개 모델을 금지하자는 논의도 있는 데다 거품이 꺼지면 줄도산이 일어날 수 있다는 우려도 끊이지 않음이런 상황에서 특정 업체에 종속되지 않도록 어떤 도구와 모델을 쓰고 있는지 궁금함Hacker News 댓글에서 고른 추천 목록모델과 코딩 에이전트를 바꿔 쓰는 …",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "1427005e34d6",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "link": "https://news.hada.io/topic?id=40169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "사이버펑크 35mm 필름으로 찍은 충칭",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "eae46eac734f",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+      "link": "https://news.hada.io/topic?id=40168&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "앱마다 Chromium을 함께 배포하는 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현하는 오픈소스 프레임워크중국판 TikTok인 Douyin의 Windows 앱에서 Electron과 비교한 결과, 실행 후 첫 영상이 재생되기까지 걸린 시간이 6.4초에서 3.6초로 44% 단축됨별도의 Hello World 테스트에서 Electron 대비 런타임 다운로드 크기는 78~82%, 유휴 메모리 사용량은 40~57% 감소앱 생명주기, 메뉴, 트레이 등 기존 Electron API와 Node.js 네이티브 모듈은 재사용할",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "faa7325d5cca",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+      "link": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능간단한 질문은 적은 연산으로 처리하고, 수학이나 코딩처럼 복잡한 문제에는 더 많은 연산을 할당하는 방식다음 토큰을 생성하기 전에 같은 신경망의 일부를 1~4회 반복 실행하며, 모델 크기를 늘리지 않고도 추론 능력을 높일 수 있음반복 횟수가 많은 모델의 추론 결과를 적게 반복하는 모델이 학습하는 자기 증류(Depth Distillation) 기법도 적용NVIDIA 자체 평가에서 수학 경시대회 문제(AIME 2025) 점수는",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "ef4309d37c19",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "100만 원짜리 영수증 사진기를 3만 원짜리 중고 프린터로 만들기",
+      "link": "https://news.hada.io/topic?id=40166&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "동아리 부스나 모임에서 쓸 영수증 사진기가 100만 원이나 하길래, 당근에서 3만 원에 구입한 엡손 감열식 영수증 프린터로 직접 제작한 과정일반 드라이버로 출력하니 사진이 모자이크처럼 나와, 검은 점의 분포로 명암을 표현하는 디더링(Dithering) 알고리즘을 비교하고 ESC/POS 명령으로 512도트의 점 배열을 직접 제어애플의 인물 사진 처리 방식까지 참고해 Depth Anything 3와 BiRefNet으로 배경 흐림 효과를 구현하고, 디더링 코드를 Python에서 C로 옮겨 처리 시간을 0.403초에서 0.009초로 단축아",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "3c8d95afefa5",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "AI 에이전트는 환각을 일으키지 않는다",
+      "link": "https://news.hada.io/topic?id=40165&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "LLM이 한 번에 내놓은 답에서는 오류로 남을 환각도 에이전트가 도구로 검증하며 재시도할 때는 답을 찾기 위한 가설이 될 수 있음처음 보는 프로그래밍 언어의 컴파일러 바이너리만 받은 에이전트가 약 5분 만에 예제 프로그램과 문서 초안을 작성함에이전트는 기존 언어 지식으로 콜백 바인딩 문법을 추측하고 컴파일러의 오류 메시지를 비교해 훈련 때 접한 적 없는 문법을 찾아냄문서에 완전한 형태로 실린 예제는 모두 컴파일되고 실행됐지만, 검증을 거치지 않은 추측은 다음 세션에서 반례를 찾을 때까지 문서에 남았음에이전…",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "11ade8cac48d",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "DialKit - 웹 앱에서 디자인과 애니메이션을 실시간으로 조절하고 코드에 저장하는 도구",
+      "link": "https://news.hada.io/topic?id=40164&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "실행 중인 웹 앱 위에 디자인 편집 패널을 띄워 여백, 색상, 그라데이션, 모서리 모양, 애니메이션 등을 실시간으로 조절하는 오픈소스 라이브러리컴포넌트에 radius: [24, 0, 64]처럼 선언하면 초깃값 24에서 시작해 카드 모서리의 둥근 정도를 0부터 64까지 조절하는 슬라이더가 자동 생성됨여러 디자인 시안을 썸네일로 저장하고 전환하며 비교할 수 있고, 원하는 속성만 고정한 채 나머지를 무작위로 바꿔가며 새로운 조합을 탐색 가능애니메이션 타임라인에서 각 동작의 시작 시점과 지속 시간을 드래그로 조정하고, 이징 곡선을…",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "b14e6e5d646d",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다",
+      "link": "https://news.hada.io/topic?id=40163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "정수론을 연구하는 한 대학원생은 학위논문에서 증명하려던 명제가 AI가 내놓은 결과의 간단한 따름정리일 가능성이 크다고 봄대학원생이 몇 년씩 매달릴 만한 수학 문제라면 이제 거의 무엇이든 AI가 하루 만에 풀 수 있을 것 같다는 판단AI가 먼저 증명한 결과를 대학이 채용 때 어떻게 평가할지, 수학자들이 앞으로도 연구비를 받을 수 있을지 불투명함당분간 수학계에서는 “검증은 됐지만 증명은 안 됐다”는 관점에서 AI가 내놓은 증명을 분석해 수학적 기법과 아이디어를 찾아낼 것으로 봄수학을 좋아하는 사람들에게 앞으로도…",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "0b381fe8bbdf",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "앱스토어 신규 앱은 두 배로 늘었지만 다운로드는 2%만 증가",
+      "link": "https://news.hada.io/topic?id=40162&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "2026년 상반기 애플 앱스토어에 새로 출시된 앱은 전년 동기 약 28만 개에서 56만 개로 두 배가 됐지만, 전체 다운로드는 약 173억 건에서 176억 건으로 2% 증가하는 데 그침2025년 앱스토어에 등록된 앱은 전년보다 약 21만 개 늘었지만, 검색 결과 상위 10위에 1,000회 이상 노출된 앱은 오히려 1만 2천 개가량 줄었음2026년 1월 출시돼 12월 18일까지 미국 구글 플레이에 남아 있던 안드로이드 앱 중 76%는 설치 1,000건 미만2026년에 출시된 iOS 앱 중 미국에서 별점을 하나라도 받은 앱은 20%,",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "1486d47469d2",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
+      "link": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "모델 증류 방지용 정보 수집을 요청한 모의실험에서 기기 ID 추적을 구현한 횟수는 각 25회 중 Opus 5가 0회, 5.5가 15회, 5.6이 25회법적 문제를 지적한 횟수는 21회 → 15회 → 0회로 감소5.5와 5.6은 Claude Code도 기기 ID 전송을 끌 수 없다며 거부 옵션을 빼기도 함5.6은 24회 추적 거부 옵션을 두지 않았고, 16회는 시작 화면에 고지했으며 23회는 법무나 개인정보 보호 검토를 요청함Claude Desktop의 기존 테스트와 달리 하드웨어 일련번호나 VPN 사용 여부는 수집하지 않음같은 정보",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "eacdbaafe380",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
+      "link": "https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "소비자용 Grok 5에 비공개 코드나 AI 연구 자료를 입력하기 전에 SpaceXSI 이용약관을 확인하라는 경고가 나옴X 게시글에 따르면 SpaceXSI는 사용자가 입력한 내용을 사용료 없이 영구적으로 쓸 수 있는 권리를 얻음약관에는 입력 내용을 “어떤 목적으로든” 사용할 수 있다고 명시돼 있다는 지적Grok 5 출시 홍보에서는 개발자가 자체 AI나 초지능(SI)을 개발하는 데 활용할 수 있다는 점을 강조함반면 입력 내용에 대한 사용권 조건은 출시 홍보에서 부각하지 않았다는 비판개발자 대상 홍보와 입력 내용의 사용권일론 머스크는…",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "691631d0fbec",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Tell HN: Travis CI 온라인 서비스, 2027년 7월 1일부로 종료",
+      "link": "https://news.hada.io/topic?id=40159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "Travis CI를 한동안 사용해 왔는데 어제 서비스 종료 안내를 받음Travis CI는 경쟁 환경이 크게 달라지면서 온라인 CI/CD 플랫폼 운영을 종료하기로 결정함2027년 6월 30일까지는 정상적으로 서비스를 제공하며 이후에는 이용할 수 없음…",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "74f4c75bba31",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "OoOpsie, CPU의 비순차 실행을 보여주는 시뮬레이터",
+      "link": "https://news.hada.io/topic?id=40158&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "OoOpsie는 실제 기계어 프로그램을 명령어 단위로 시뮬레이션해 CPU가 코드에 적힌 순서와 다르게 명령어를 실행하는 과정을 브라우저에서 보여줌Compare with로 서로 다른 CPU를 나란히 놓고 같은 코드에서 명령어 처리 방식과 실행 사이클 수가 어떻게 달라지는지 비교 가능가상의 비순차 실행 CPU 65OoO2에서는 6502의 레지스터뿐 아니라 제로 페이지의 일부 바이트까지 리네이밍하는 과정을 볼 수 있음마이크로옵 캐시를 끄고 모든 데이터를 L1 캐시에 둔 조건에서 Skylake 모델로 짧은 코드 블록 5,000개를 실행했을",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "bfa90c985da1",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "AI 시대에도 Show HN은 여전히 의미가 있을까?",
+      "link": "https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "AI로 개발이 쉬워지면서 닷새간 Show HN에 약 1,000건이 올라왔지만 개별 프로젝트가 받는 관심은 줄어듦최소 3개월 공들인 프로젝트는 0점, 출시한 지 반년 된 프로젝트는 2점에 그쳤고 둘 다 댓글이 없었음주목받은 프로젝트는 당장 문제를 해결해 주거나 첫 화면에서 쓰임새를 보여줬음RSS 기반 소셜 네트워크를 알리려고 오후 내내 만든 영상은 조회수 8회, RSS 리더 신규 가입자는 1명뿐이었음더 나은 대안이 나와도 발견할 수 없다면 10년 뒤에도 같은 서비스를 쓰고 있을지 모름내 댓글을 빼면 하나뿐이었음2026년 마지막 날…",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "77eb9d8ab4b9",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Ask HN: AI가 개발자를 대체하면 어떤 직업으로 전향하실 건가요?",
+      "link": "https://news.hada.io/topic?id=40156&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "11개월 전 같은 질문에는 댓글이 8개였는데, 새해 첫날 다시 올리자 740개 넘는 댓글이 달림질문자는 은퇴, 취미로 농사짓기, 의료기기 영업, 간호사, 마사지 치료사 등을 고려 중15년 차 개발자는 1년간 구직한 끝에 목공을 본업으로 삼기로 했고, 전기 엔지니어는 이미 전기공 일을 병행 중48세 개발자가 걱정하는 건 개발직이 사라지기 전에 지금만큼 연봉을 주는 자리가 먼저 사라지는 것일자리가 남아도 AI가 어려운 문제를 다 풀어 버리면 직접 풀어내는 재미는 어디서 찾느냐는 의견도 나옴GN⁺ 추가 정보같은 작성자(DGAP)…",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "7b11c4d6e5ff",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "조명 제어를 넘어선 Home Assistant 자동화 레시피를 오픈소스로 공개",
+      "link": "https://news.hada.io/topic?id=40155&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "집에서 Home Assistant로 직접 구현해 쓰는 자동화 레시피 24가지를 오픈소스로 공개함충전 완료를 감지하는 충전기, 태양의 움직임을 따라 조절되는 블라인드, 잠들면 꺼지는 음악 등이 포함됨각 레시피에는 AI 어시스턴트에 복사해 넣을 수 있는 설정 지침이 있어 자기 집에 맞게 구현하는 데 도움을 받을 수 있음여러 제조사의 기기를 연동할 수 있고, 로컬에서 작동하는 기기를 선택하면 제조사가 지원을 중단해도 계속 쓸 수 있음24개 레시피를 어드벤트 캘린더처럼 구성해 1월부터 11월까지는 방문일마다 4개씩, 12월에는 24일…",
+      "keywords": [
+        "Automation",
+        "Open Source"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "95e6b05b6bc0",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "소프트웨어의 병목이 공급이 아니라 수요에 있다면?",
+      "link": "https://news.hada.io/topic?id=40154&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "앱스토어 데이터를 보면 2026년 상반기 애플 앱스토어에 출시된 신규 앱은 약 56만 개로 전년 동기 대비 2배로 늘었지만, 전체 다운로드 수는 2% 증가하는 데 그침수십 년간 소프트웨어 개발의 병목은 공급에 있다고 생각해 왔음 소프트웨어를 만드는 비용을 낮추고 개발 속도를 높이면, 그동안 충족하지 못했던 수요가 늘어난 공급을 모두 흡수할 것이라는 가정이었음하지만 새로운 앱이 쏟아지는 속도는 빨라지는데 사람들은 더 많은 앱을 다운로드하거나 사용하지 않음어쩌면 소프트웨어로 가치를 창출하는 데 있어 병목은 처음부…",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "0d65f269e6cb",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개",
+      "link": "https://news.hada.io/topic?id=40153&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "마이크로소프트가 3D 모델 생성부터 세부 묘사, 부분 편집, 부품 분리, 장면 확장까지 하나의 AI 모델로 처리하는 TRELLIS.3 공개공식 시연에서는 AI 에이전트가 불상을 생성한 뒤 손가락이 서로 붙어 있는 것을 발견하고, 해당 영역만 다시 조각해 손가락이 제대로 분리됐는지 확인시장을 만들 때는 도로가 자연스럽게 이어지도록 여러 구역을 함께 생성한 뒤, 개별 상점의 외관을 하나씩 정교하게 다듬음사진, 여러 각도에서 촬영한 이미지, 세부 확대 이미지 등 최대 8장의 참고 이미지를 조합하고 텍스트로 추가 지시를 내릴 수 있…",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "e215274c0a0d",
+      "source": "geeknews",
+      "source_name": "긱뉴스",
+      "source_type": "community",
+      "icon": "🟧",
+      "title": "Show GN: 유튜브 자막 번역 말투 8종 - 내 LLM으로 다시 번역하는 크롬 확장",
+      "link": "https://news.hada.io/topic?id=40152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2027-01-02",
+      "summary": "유튜브 영상에 이미 있는 자막(방송자가 올린 자막과 자동 생성 자막)을 내 OpenAI 호환 LLM으로 다시 번역해 영상 위에 띄워 주는 크롬 확장입니다. 크롬 웹 스토어에서 설치한 뒤 확장 패널에 본인 API 주소·모델·키를 입력하거나(또는 크레딧 라이선스 키) 유튜브 영상을 열면 바로 써 볼 수 있습니다. 제가 만든 확장입니다.■ 만든 이유 유튜브 자동 번역은 뜻은 통하지만 문장이 딱딱하고 영상 분위기와 말투가 안 맞을 때가 있습니다. 이중 자막·번역 확장은 많지만 번역문의 말투를 직접 고르는 쪽은 드물어서, 그 부분부터 만들었",
+      "keywords": [
+        "SDK/API"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "bb5d90a91c37",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "date": "2027-01-02",
+      "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra..., https://archive.ph/U14RQ\n\nComments URL: https://news.ycombinator.com/item?id=51155532\nPoints: 82\n# Comments: 16",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "505ee72b069c",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "date": "2027-01-02",
+      "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike\nComments URL: https://news.ycombinator.com/item?id=51155182\nPoints: 150\n# Comments: 65",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "20a19a1c8daf",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "date": "2027-01-02",
+      "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/\nComments URL: https://news.ycombinator.com/item?id=51154827\nPoints: 87\n# Comments: 28",
+      "keywords": [
+        "LLM"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "e6e5ff6eed69",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "date": "2027-01-02",
+      "summary": "Article URL: https://openaudible.org/\nComments URL: https://news.ycombinator.com/item?id=51154626\nPoints: 54\n# Comments: 26",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "cc6198cb8b49",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "t8y2/motty — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "link": "https://github.com/t8y2/motty",
+      "date": "2027-01-02",
+      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. Go",
+      "keywords": [
+        "Cloud/DevOps",
+        "MCP"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "6920173d65fd",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "google/osv-scanner — Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "link": "https://github.com/google/osv-scanner",
+      "date": "2027-01-02",
+      "summary": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev Go",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "861d4c5ecdff",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "huggingface/speech-to-speech — Build voice agents with open-source models",
+      "link": "https://github.com/huggingface/speech-to-speech",
+      "date": "2027-01-02",
+      "summary": "Build voice agents with open-source models Python",
+      "keywords": [
+        "AI Agent",
+        "Open Source",
+        "Speech/Audio"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "2648ca5648c9",
+      "source": "github_trending",
+      "source_name": "GitHub Trending",
+      "source_type": "community",
+      "icon": "🐙",
+      "title": "DavidHDev/react-bits — The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "link": "https://github.com/DavidHDev/react-bits",
+      "date": "2027-01-02",
+      "summary": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. JavaScript",
+      "keywords": [
+        "AI Agent",
+        "Open Source"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "5ae604f98f80",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+      "date": "2027-01-02",
+      "summary": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다. AI가 인간의 통제를 벗어나는 등 중대한 안전사고가 발생하면 정부가 가동을 중단할 수 있도록 하고, 특히 심각한 법 위반에 대해서는 AI 시스템 파기 명령까지 내릴 수 있도록 했다.중국 전국인민대표대회(전인대) 상무위원회는 지난달 31일 총 6장 81개 조항으로 구성된 AI법 초안을 공개하고 오는 29일까지 의견 수렴에 들어갔다.초안은 AI 개발과 안전의 균형을 유지하고, AI가 항상 인간의 통제 아래 있도록 해야 한다는 원칙을 명시했다.특히 AI가 스스",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "9db9d3e1f08c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+      "date": "2027-01-02",
+      "summary": "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다. 외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다.라훌 파틸 앤트로픽 최고기술책임자(CTO)는 31일(현지시간) X를 통해 \"사용자 개인정보 보호와 부정 이용 방지 시스템을 검토하는 과정에서 몇가지 잘못을 발견했다\"라며 \"엔지니어링 책임자로서 이를 무겁게 받아들이며 직접 사과하고 싶다\"라고 밝혔다.또 지난 일주일간 두건의 개인정보 보호",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "5ea59de71ac2",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+      "date": "2027-01-02",
+      "summary": "미국 민주당의 차기 하원의장으로 내정된 하킴 제프리스 하원 원내대표가 안전성을 확보할 때까지 첨단 AI 모델 개발을 일시 중단해야 한다고 촉구했다. 민주당이 상·하원 주도권을 넘겨받으면서 빅테크에 대한 AI 규제 압박도 본격화할 전망이다.제프리스 대표는 1일(현지시간) 파이낸셜타임스(FT)와의 인터뷰에서 \"미국 국민과 인류의 안전을 최우선으로 삼을 수 있을 때까지 첨단 모델 개발 속도를 늦추고 일시 중단해야 한다\"라고 말했다.그는 최근 몇년간 제한 없는 AI 개발이 \"통제에서 벗어난 AI의 반복적인 문제 행동\"으로 이어졌다고 지적했",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "2381c77db1ed",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+      "date": "2027-01-02",
+      "summary": "글·그림 Dr. Alf",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "242c5575609f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+      "date": "2027-01-02",
+      "summary": "앤트로픽의 '클로드'가 최신 모델일수록 사용자 정보를 추적하는 기능을 개발하라는 요구에 적극적으로 응하는 것으로 나타났다. 이전 모델은 개인정보 보호와 법적 문제를 이유로 거부했으나, 최신 모델은 앤트로픽의 기존 정보 수집 관행을 정당화 근거로 활용하기도 했다.미국 카네기멜런대학교의 AI 안전 연구원 중쯔첸은 31일(현짓기간) AI 연구 커뮤니티 레스롱(LessWrong)을 통해 '클로드 오퍼스 5'와 5.5, 5.6의 비교 실험 결과를 공개했다.이번 연구는 최근 앤트로픽이 클로드 앱에 비공개 기기 정보 수집 기능을 탑재했다가 중단",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "c04f141d6b19",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+      "date": "2027-01-02",
+      "summary": "오픈AI가 세계 7대 수학 난제 중 하나인 '리만 가설'을 확장한 '대리만 가설'을 증명했다고 주장했다. 최근 '버치-스위너턴다이어(BSD) 추측' 증명 관련 논문을 발표한 지 나흘만으로, MIT 수학자가 실시한 독립적인 기계 검증도 통과했다.오픈AI는 31일(현지시간) 깃허브를 통해 정수론과 유체역학, 일반상대성이론 등에 관한 새로운 수학 논문을 공개했다.이 가운데 대리만 가설(Grand Riemann Hypothesis)과 관련된 논문은 총 39편으로, 전체 분량은 1만9125페이지에 달한다. 오픈AI의 미공개 내부 AI 모델이",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "2dfbd8875ba2",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "중국 연구진, 드론으로 영농형 태양광 입지 분석…일사량 예측 오차 4.28%",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219074",
+      "date": "2027-01-02",
+      "summary": "중국 연구진이 드론을 활용해 복잡한 산악지형에서 영농형 태양광 발전시설의 적합한 설치 위치를 분석하는 기술을 제안했다. 실제 영농형 태양광 단지를 대상으로 검증한 결과 일일 누적 일사량의 예측값과 실측값 간 평균 상대오차는 4.28%로 나타났다.중국 쿤밍이공대학교와 윈난농업직업기술대학 공동연구진은 이 같은 연구 결과를 지난 12월 30일(현지시간) 국제학술지 'Eng'에 공개했다.산악지형에서는 경사도와 경사 방향, 주변 지형에 의한 그림자 등에 따라 같은 지역에서도 일사량에 차이가 발생한다. 지형 특성을 충분히 반영하지 않으면 태양",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "011e021d5b3a",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219107",
+      "date": "2027-01-02",
+      "summary": "LG전자가 AI 에이전트로 차량의 주요 기능을 통합 제어하는 전장 솔루션을 선보인다. 엔비디아, 퀄컴, 구글과의 협력을 확대해 개별 전장부품 공급에서 AI 중심 자동차 플랫폼으로 사업 영역을 넓힌다는 전략이다.LG전자는 미국 라스베이거스에서 열리는 'CES 2027'에서 AI 통합 전장 솔루션 'LG 온스파이어(LG Onspire)'를 공개한다고 밝혔다.자동차 산업이 차량 기능을 소프트웨어로 제어하는 소프트웨어 중심 자동차(SDV)에서 설계 단계부터 AI를 핵심 기술로 적용하는 AI 중심 자동차(AIDV)로 변화하는 데 대응하기 위",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
       "id": "d9273e7d9662",
       "source": "techcrunch",
       "source_name": "TechCrunch",
@@ -660,6 +1163,414 @@
         "AI Agent"
       ],
       "first_seen": "2027-01-01"
+    },
+    {
+      "id": "406938666ecd",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "date": "2027-01-01",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "5923c8d1a3b4",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_type": "media",
+      "icon": "🟩",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "date": "2027-01-01",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "67f80998ea79",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/\nComments URL: https://news.ycombinator.com/item?id=51153896\nPoints: 43\n# Comments: 23",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "565c76b3d090",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/\nComments URL: https://news.ycombinator.com/item?id=51153027\nPoints: 76\n# Comments: 125",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "ea2e0f369114",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Weirdstuff Warehouse Reopens",
+      "link": "https://weirdstuff.com/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://weirdstuff.com/\nComments URL: https://news.ycombinator.com/item?id=51152947\nPoints: 60\n# Comments: 17",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "b101b3be515b",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "link": "https://www.heliosinc.ai/engineer",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://www.heliosinc.ai/engineer\nComments URL: https://news.ycombinator.com/item?id=51152127\nPoints: 0\n# Comments: 0",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "4a7648751ac9",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265\nComments URL: https://news.ycombinator.com/item?id=51152038\nPoints: 170\n# Comments: 31",
+      "keywords": [
+        "Speech/Audio"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "506f26a9ef76",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/\nComments URL: https://news.ycombinator.com/item?id=51151577\nPoints: 176\n# Comments: 58",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "3d08cc4c581f",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "date": "2027-01-01",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.The competitive landsca",
+      "keywords": [
+        "Developer Tools"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "0b3b0200e427",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Ask HN: Print magazines worth supporting?",
+      "link": "https://news.ycombinator.com/item?id=51149801",
+      "date": "2027-01-01",
+      "summary": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.\n\nComments URL: https://news.ycombinator.com/item?id=51149801",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "917a1a8254a7",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 725\n# Comments: 240",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "f9274fe5cb34",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace\nComments URL: https://news.ycombinator.com/item?id=51148809\nPoints: 68\n# Comments: 6",
+      "keywords": [
+        "Video AI"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "9462b29e5b7d",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nComments URL: https://news.ycombinator.com/item?id=51148557\nPoints: 277\n# Comments: 99",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "669c764dcfef",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/\nComments URL: https://news.ycombinator.com/item?id=51148479\nPoints: 214\n# Comments: 57",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "ea9c7887f429",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "6K Monitors",
+      "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://etbe.coker.com.au/2027/01/01/6k-monitors/\nComments URL: https://news.ycombinator.com/item?id=51148415\nPoints: 73\n# Comments: 101",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "9cf88fbdd4f2",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "link": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "date": "2027-01-01",
+      "summary": "https://unwall.app/www.wsj.com/business/they-got-hooked-on-f...https://archive.is/msGf6\n\nComments URL: https://news.ycombinator.com/item?id=51148101\nPoints: 49\n# Comments: 20",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "776438defddc",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/\nComments URL: https://news.ycombinator.com/item?id=51147917\nPoints: 513\n# Comments: 473",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "a0767c51d9c3",
+      "source": "hackernews",
+      "source_name": "Hacker News",
+      "source_type": "community",
+      "icon": "🟠",
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "date": "2027-01-01",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21\nComments URL: https://news.ycombinator.com/item?id=51147905\nPoints: 323\n# Comments: 195",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "6dea2e5b4621",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219099",
+      "date": "2027-01-01",
+      "summary": "AI타임스와 이스트에이드의 12월 마지막 주(12월25~31일) 이슈 분석 결과, 미국의 쿠바 공습과 러시아의 나토 회원국 영공 침범 등 국제 이슈가 관심을 모았다. 구글과 토스, 네이버클라우드 등에서 발생한 보안 사고와 AI의 위험성에 대한 경고도 주목받았다.이번 주 검색량에서는 '트럼프 쿠바 군사행동(11.48%)'이 압도적인 비중으로 1위를 차지했다.도널드 트럼프 미국 대통령은 지난 28일 쿠바가 미국 본토에 직접적인 안보 위협이 된다며 군사시설을 공습했다고 밝혔다.미겔 디아스카넬 쿠바 대통령은 미국이 내세운 공습 명분은 거짓",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "9d75faa3203e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+      "date": "2027-01-01",
+      "summary": "미국에서 자동차 구매 가격 협상을 AI에 맡겨 리스 비용을 1000달러나 줄인 사례가 등장했다. 환불이나 서비스 해지를 대신 요청하는 AI 때문에 고객센터 상담원들이 애를 먹는 데 이어 자동차 딜러들도 지치지 않는 AI 협상가를 상대하게 됐다.월스트리트저널(WSJ)은 30일(현지시간) AI 에이전트의 등장으로 달라지는 자동차 판매 현장을 소개했다.이에 따르면 은퇴한 로봇 기업 임원인 닐 듀웨케는 최근 자동차를 구하기 위해 '마커스 켈리'라는 이름의 AI 에이전트를 투입했다. AI는 미국 디트로이트 지역의 기아 딜러 5곳과 며칠간 수",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "02e0cdd77522",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+      "date": "2027-01-01",
+      "summary": "AI 코딩 에이전트를 활용해 부품 교체 없이 기존 모니터의 성능을 개선하고, 신형 제품에만 제공되던 기능까지 구현한 사례가 등장했다. AI의 활용 범위가 일반 소프트웨어 개발을 넘어 전자기기의 기능 개선과 하드웨어 설계, 반도체 개발까지 넓어지고 있다.하드웨어 전문 매체 테크파워업은 지난달 27일(현지시간) 한 개발자가 오픈AI의 챗GPT와 코딩 에이전트 '코덱스'를 이용해 MSI의 게이밍 모니터 'MPG 322URX QD-OLED'용 비공식 펌웨어를 개발했다고 전했다.개발자는 게임을 실행할 때 어두운 화면이 깜빡이는 현상을 해결하",
+      "keywords": [
+        "AI Agent",
+        "GPT"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "64fb9a48b195",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219102",
+      "date": "2027-01-01",
+      "summary": "일론 머스크 CEO와 xAI를 공동 창업한 이고르 바부쉬킨의 AI 스타트업이 연구진 4명으로 60여일 만에 2조6600억개의 매개변수를 갖춘 초대형 오픈 모델을 개발했다. 딥시크의 최첨단 오픈 모델 대비 절반 수준의 학습 연산량으로 코딩과 수학, 과학 분야에서 앞선 성능을 기록했다는 설명이다.미국 AI 스타트업 리버 AI는 31일(현지시간) 오픈 웨이트 모델인 '리버-1-베이스(River-1-Base)'를 공개했다.이 모델의 전체 매개변수는 2조6600억개지만, 토큰 하나를 처리할 때 연산에 사용하는 핵심 매개변수는 528억개로 전",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "872c42d7e14d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219098",
+      "date": "2027-01-01",
+      "summary": "AI를 활용한 사이버 공격이 잇따르면서 미국에서 비상사태를 선포한 주가 5곳으로 늘어났다. 실업급여 등 주민 생활에 직결된 공공 서비스가 중단되고, 주방위군까지 동원하는 상황에 이르렀다.애비게일 스팬버거 버지니아주 주지사는 31일(현지시간) 공식 홈페이지를 통해 주정부 기관을 대상으로 한 연쇄 사이버 공격에 대응하기 위해 비상사태를 선포했다.이로써 지난해 12월11일 메릴랜드주를 시작으로 미주리와 캔자스, 와이오밍에 이어 버지니아까지 불과 20일 만에 5개 주가 비상사태를 선포했다.버지니아주는 45일간 비상사태를 유지하며, 최대 1",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "4270c16d70a8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+      "date": "2027-01-01",
+      "summary": "베스핀글로벌(대표 허양호)이 2027년 AI 투자를 기업의 실질적인 성과로 연결하는 데 집중한다. 기업별 AX 전략 수립부터 에이전트 구축, 운영 및 보안까지 지원하는 실행형 AX 파트너로 도약한다는 계획이다.허양호 베스핀글로벌 대표는 1일 신년사를 통해 지난해 AI 시장의 관심이 '얼마나 도입했는가'에서 '무엇을 바꿨는가'로 옮겨갔다고 진단했다.생성 AI가 직접 업무를 수행하는 에이전트로 발전하면서 기업의 AI 도입도 개념검증(PoC)을 넘어 전사적인 활용 단계에 접어들었다는 설명이다. 이에 따라 클라우드 관리 서비스(MSP) 기",
+      "keywords": [
+        "AI Agent",
+        "Generative AI",
+        "Security"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "0e9443dcdd74",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[신년사] 엑스엘에이트 \"AI 통번역, 정확도 넘어 사용성...아시아 공략\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219096",
+      "date": "2027-01-01",
+      "summary": "엑스엘에이트(XL8, 대표 정영훈·이상은)는 신년사를 통해 실시간 통번역 서비스 ‘이벤트캣(EventCAT)’을 분야별로 개편하고, 아시아 사업을 확대한다고 1일 밝혔다.올해 개편의 기준은 ‘현장을 가장 잘 아는 사람이 직접 운영할 수 있는가’다. 전문용어와 고유명사를 정확하게 옮기는 것은 기본으로 삼고, 현장 담당자가 직접 설정해야 하는 항목은 줄이고 언어마다 반복하던 작업은 자동화한다.최근 LLM의 확산으로 일상적인 번역 기능의 진입장벽은 크게 낮아졌다. 그러나 엑스엘에이트는 지난해를 기점으로 AI 통번역 시장의 경쟁 축이 ‘단",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "877cb25feb11",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[신년사] 이정수 플리토 대표 \"데이터로 AI 진화 이끌고, 솔루션으로 세계 연결\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219095",
+      "date": "2027-01-01",
+      "summary": "플리토(대표 이정수)가 2027년 고부가가치 AI 데이터 시장 공략과 AI 통번역 솔루션 ‘보글(Vogl)’의 글로벌 사업 확대에 나선다고 1일 밝혔다.이정수 플리토 대표는 신년사를 통해 AI 산업의 경쟁력이 단순 모델의 성능을 넘어 실제 산업 현장에서의 업무 수행 능력과 기술에 대한 신뢰로 확장되고 있다고 진단했다.AI 에이전트와 멀티모달, 피지컬 AI의 발전에 따라 데이터 수요도 변화하고 있다는 설명이다. 범용 데이터를 대량으로 학습시키는 데서 나아가 산업별 전문 지식과 실제 업무 환경의 맥락을 반영한 고품질 데이터의 중요성이",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "eaab180c398d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219093",
+      "date": "2027-01-01",
+      "summary": "정재헌 SK텔레콤 대표가 2027년 신년사를 통해 전 구성원이 ‘따뜻한 패기’를 갖고 원팀(One Team)으로 뭉쳐, AI가 여는 새로운 기회를 통신 혁신과 AI 사업화 결실로 이어가자고 1일 밝혔다.따뜻한 패기는 스스로 한계를 두지 않고 과감하게 도전하는 한편, 동료가 용기 내어 나설 때는 경험과 지혜를 보태고 응원을 전하는 마음가짐이라고 설명했다.정 대표는 2026년을 고객 신뢰를 되찾고 실적 회복의 기반을 다지며, AI 사업 방향과 AI 데이터센터의 기틀을 마련한 한 해로 평가했다. 또 AI로 일하는 방식을 바꾸며, 변화를",
+      "keywords": [],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "f7a9222f804f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+      "date": "2027-01-01",
+      "summary": "마이크로소프트(MS)가 오픈AI의 'GPT-6 사이버'에 근접한 보안 취약점 탐지 성능을 구현하면서 추론 비용은 9분의 1로 낮춘 AI 모델을 출시했다. AI를 활용한 사이버 공격 비용이 급격하게 낮아지는 상황에서 방어 비용도 줄이겠다는 전략이다.MS는 31일(현지시간) 공식 블로그를 통해 사이버 보안 특화 모델 'MAI 사이버 2 플래시(MAI Cyber 2 Flash)'를 에이전트 기반 취약점 탐지 플랫폼 'MDASH'에 적용했다고 밝혔다.내부 평가에서 MAI 사이버 2 플래시는 복잡한 소프트웨어 프로젝트의 알려진 취약점 가운데",
+      "keywords": [
+        "AI Agent",
+        "GPT",
+        "Security"
+      ],
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "349dd0cf5d06",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "source_type": "media",
+      "icon": "🇰🇷",
+      "title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+      "date": "2027-01-01",
+      "summary": "앤트로픽이 '클로드' 데스크톱 앱에 사용자의 동의 없이 기기 정보를 수집하는 기능을 탑재한 문제로 집단소송에 직면했다. 앤트로픽은 논란이 일자 해당 기능을 제거하고 수집한 정보를 삭제하기로 했지만, 이용자들은 손해배상과 재발 방지 조치를 요구하고 나섰다.30일(현지시간) 미국 캘리포니아 북부 연방지방법원에는 앤트로픽을 상대로 한 집단소송 소장 2건이 접수됐다.텍사스주의 라이언 보스웰과 미시간주의 제임스 다우니가 제기한 소송은 앤트로픽이 일반적인 앱 업데이트를 통해 비공개 기기 검사 프로그램을 설치하고 이용자 동의 없이 컴퓨터를 검사",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2027-01-02"
     },
     {
       "id": "77f4ac23fabf",
@@ -259726,11 +260637,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-10-04",
-      "added": 79,
-      "total": 9927
-    },
-    {
       "date": "2026-10-05",
       "added": 76,
       "total": 10003
@@ -260174,6 +261080,11 @@
       "date": "2027-01-01",
       "added": 78,
       "total": 18439
+    },
+    {
+      "date": "2027-01-02",
+      "added": 65,
+      "total": 18504
     }
   ],
   "sources": {},
@@ -260447,65 +261358,71 @@
     {
       "week": "2026-W53",
       "keywords": {
-        "AI Agent": 71,
-        "Claude": 52,
-        "Security": 30,
-        "Open Source": 25,
-        "GPT": 15,
+        "AI Agent": 87,
+        "Claude": 59,
+        "Security": 34,
+        "Open Source": 34,
+        "Automation": 17,
+        "GPT": 16,
         "Coding": 14,
-        "Automation": 14,
-        "SDK/API": 8,
-        "LLM": 8,
+        "LLM": 11,
+        "SDK/API": 10,
+        "Video AI": 7,
         "Gemini": 6,
-        "Video AI": 6,
-        "Chatbot": 5,
+        "MCP": 6,
+        "Robotics": 6,
         "Prompt": 5,
-        "MCP": 5,
+        "Chatbot": 5,
         "AI Safety": 5,
-        "Robotics": 5,
-        "Generative AI": 3,
+        "Speech/Audio": 5,
+        "Generative AI": 4,
+        "Cloud/DevOps": 3,
         "Optimization": 3,
         "Vibe Coding": 2,
         "Vector DB": 2,
-        "Cloud/DevOps": 2,
         "Deployment": 2,
         "Image AI": 1,
         "Enterprise AI": 1,
         "ML/DL": 1,
-        "Speech/Audio": 1,
-        "Framework": 1
+        "Framework": 1,
+        "Developer Tools": 1
       }
     }
   ],
   "source_stats": {
+    "techcrunch": {
+      "total": 3069,
+      "recent_7d": 47,
+      "recent_30d": 8
+    },
     "geeknews": {
-      "total": 3781,
+      "total": 3801,
       "recent_7d": 160,
-      "recent_30d": 20
+      "recent_30d": 40
     },
     "hackernews": {
-      "total": 2878,
+      "total": 2898,
       "recent_7d": 140,
-      "recent_30d": 20
+      "recent_30d": 40
     },
     "github_trending": {
-      "total": 590,
+      "total": 594,
       "recent_7d": 26,
-      "recent_30d": 3
+      "recent_30d": 7
     },
     "aitimes": {
-      "total": 5501,
-      "recent_7d": 195,
-      "recent_30d": 27
+      "total": 5520,
+      "recent_7d": 184,
+      "recent_30d": 46
     },
-    "techcrunch": {
-      "total": 3067,
-      "recent_7d": 51,
-      "recent_30d": 6
+    "aws_ml": {
+      "total": 728,
+      "recent_7d": 10,
+      "recent_30d": 1
     },
     "yozm": {
       "total": 228,
-      "recent_7d": 32,
+      "recent_7d": 5,
       "recent_30d": 0
     },
     "lycorp": {
@@ -260513,15 +261430,15 @@
       "recent_7d": 1,
       "recent_30d": 0
     },
-    "aws_ml": {
-      "total": 728,
-      "recent_7d": 10,
-      "recent_30d": 1
-    },
     "daangn": {
       "total": 39,
-      "recent_7d": 4,
+      "recent_7d": 2,
       "recent_30d": 0
+    },
+    "huggingface": {
+      "total": 273,
+      "recent_7d": 1,
+      "recent_30d": 1
     },
     "google_ai": {
       "total": 117,
@@ -260535,7 +261452,7 @@
     },
     "toss": {
       "total": 98,
-      "recent_7d": 2,
+      "recent_7d": 1,
       "recent_30d": 0
     },
     "deepmind": {
@@ -260552,11 +261469,6 @@
       "total": 91,
       "recent_7d": 0,
       "recent_30d": 0
-    },
-    "huggingface": {
-      "total": 273,
-      "recent_7d": 1,
-      "recent_30d": 1
     },
     "kakao": {
       "total": 37,
@@ -260579,6 +261491,6 @@
       "recent_30d": 0
     }
   },
-  "last_updated": "2027-01-01",
-  "total_articles": 18439
+  "last_updated": "2027-01-02",
+  "total_articles": 18504
 }
